@@ -17,24 +17,6 @@
    1,
    1
   ],
-  "enbreakSequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ],
-  "group": "default",
-  "resetCycle": 2.5,
   "durabilitySequence": [
    1,
    0,
@@ -60,7 +42,25 @@
    1,
    0,
    0
-  ]
+  ],
+  "enbreakSequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "group": "default",
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -79,6 +79,32 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -97,7 +123,26 @@
    1
   ],
   "group": "Ambor",
-  "resetCycle": 1,
+  "resetCycle": 1
+ },
+ {
+  "damageSequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "durabilitySequence": [
    1,
    0,
@@ -123,25 +168,6 @@
    1,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
   ],
   "enbreakSequence": [
    1,
@@ -160,33 +186,7 @@
    1
   ],
   "group": "Venti",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -205,6 +205,40 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -223,41 +257,7 @@
    1
   ],
   "group": "Fischl",
-  "resetCycle": 5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 5
  },
  {
   "damageSequence": [
@@ -276,6 +276,38 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -294,42 +326,36 @@
    1
   ],
   "group": "Diluc",
-  "resetCycle": 5,
+  "resetCycle": 5
+ },
+ {
+  "damageSequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
   "durabilitySequence": [
    1,
    0,
    0,
+   1,
    0,
    0,
    1,
    0,
    0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "damageSequence": [
    1,
    0,
    0,
@@ -363,33 +389,7 @@
    1
   ],
   "group": "Hutao_ExtraAttack",
-  "resetCycle": 0.8,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 0.8
  },
  {
   "damageSequence": [
@@ -400,6 +400,14 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -409,18 +417,18 @@
    1
   ],
   "group": "Skirmisher_Fat_SprayGun_Ice",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -437,18 +445,18 @@
    1
   ],
   "group": "Mimik_Common",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -465,15 +473,7 @@
    1
   ],
   "group": "Regisvine_Common",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -487,6 +487,18 @@
    0,
    0,
    0
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -501,19 +513,7 @@
    1
   ],
   "group": "ElementReaction_Damage_Attenuation_1",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -528,6 +528,18 @@
    0,
    0
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -541,19 +553,7 @@
    1
   ],
   "group": "ElementReaction_Damage_Attenuation_2",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -561,6 +561,14 @@
    0.25,
    0.1,
    0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
    0.1,
    0.1
   ],
@@ -573,18 +581,18 @@
    0.1
   ],
   "group": "Oceanid_Crab_WaterStream",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -601,15 +609,7 @@
    0
   ],
   "group": "Animal_Boar_03_RushAttack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -620,6 +620,14 @@
    0,
    0
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -629,19 +637,37 @@
    1
   ],
   "group": "Abyss_Fire_FireEnergy_Attenuation",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -674,36 +700,18 @@
    1
   ],
   "group": "Avatar_Pole_ExtraAttack",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -720,21 +728,42 @@
    0
   ],
   "group": "Monster_Tartaglia_Attenuation_1",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
    1,
    1,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
    0,
    0,
    0,
@@ -791,39 +820,18 @@
    1
   ],
   "group": "Ayaka_ExtraAttack",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -840,18 +848,18 @@
    0
   ],
   "group": "Monster_Konungmathr_Attenuation_1",
-  "resetCycle": 0.4,
-  "durabilitySequence": [
+  "resetCycle": 0.4
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -868,15 +876,7 @@
    0
   ],
   "group": "Monster_Konungmathr_Attenuation_2",
-  "resetCycle": 0.4,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.4
  },
  {
   "damageSequence": [
@@ -890,6 +890,17 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    0,
@@ -902,21 +913,19 @@
    0
   ],
   "group": "Monster_Effigy_Elite_Rock_StoneBall",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -935,22 +944,21 @@
    0
   ],
   "group": "Xiao_DevilDash",
-  "resetCycle": 0.1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.1
  },
  {
   "damageSequence": [
    1,
    0.5,
    0.25,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
    0,
    0,
    0
@@ -964,18 +972,18 @@
    1
   ],
   "group": "Monster_Primo_Attenuation_Breathe",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -992,15 +1000,7 @@
    0
   ],
   "group": "Monster_Primo_Attenuation_ScaleGadget",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -1010,6 +1010,14 @@
    0,
    0,
    0
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -1020,18 +1028,18 @@
    1
   ],
   "group": "MonsterAffix_GeneralSkill_IceDamage_Prison",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.25,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.25,
@@ -1048,18 +1056,18 @@
    1
   ],
   "group": "Monster_Invoker_Deacon_Attenuation_1",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0.5,
    0.25,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.25,
@@ -1076,15 +1084,7 @@
    1
   ],
   "group": "Monster_Invoker_Deacon_Attenuation_2",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.25,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -1095,6 +1095,14 @@
    0.25,
    0.25
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
   "enbreakSequence": [
    1,
    0,
@@ -1104,18 +1112,18 @@
    0
   ],
   "group": "Monster_Invoker_Herald_Attenuation_1",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1132,18 +1140,18 @@
    1
   ],
   "group": "Effigy_Ice_Attenuation_1",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    1,
    1,
@@ -1160,15 +1168,7 @@
    1
   ],
   "group": "Effigy_Ice_Attenuation_2",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -1176,6 +1176,12 @@
    0.5,
    0.2,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -1184,13 +1190,7 @@
    1
   ],
   "group": "Effigy_Fire_DiveCrush",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
@@ -1203,6 +1203,17 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -1216,21 +1227,18 @@
    1
   ],
   "group": "Effigy_Fire_MultiFire",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1247,15 +1255,7 @@
    1
   ],
   "group": "Effigy_Fire_RollingCharge",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -1265,6 +1265,13 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -1273,14 +1280,7 @@
    1
   ],
   "group": "Monster_Dahaka_Breath",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -1291,6 +1291,15 @@
    0,
    0,
    0
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -1302,16 +1311,7 @@
    0
   ],
   "group": "Monster_Brute_Electric_None",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -1320,6 +1320,24 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -1329,25 +1347,7 @@
    1
   ],
   "group": "SceneObj_ThunderFloor",
-  "resetCycle": 5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 5
  },
  {
   "damageSequence": [
@@ -1355,18 +1355,18 @@
    0.25,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
    1
   ],
   "group": "Monster_Shougun_ElectricEye",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -1380,6 +1380,18 @@
    0,
    0,
    0
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -1394,19 +1406,7 @@
    0
   ],
   "group": "Monster_Abyss_Electric_ElectricCircle",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -1415,6 +1415,12 @@
    0.25,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -1422,16 +1428,18 @@
    1
   ],
   "group": "Monster_Effigy_Water_SurgeStrike",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1448,18 +1456,19 @@
    0
   ],
   "group": "Monster_LaSignora_Attenuation_Impulse",
-  "resetCycle": 1,
-  "durabilitySequence": [
+  "resetCycle": 1
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
+   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1478,19 +1487,21 @@
    0
   ],
   "group": "Shenhe_ElementalArt_L_Bullet",
-  "resetCycle": 0.1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1513,21 +1524,19 @@
    0
   ],
   "group": "Monster_ForlornVessel_Lance_ChargeAtk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1546,19 +1555,18 @@
    0
   ],
   "group": "Yae_ExtraAttack",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
-   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1575,18 +1583,18 @@
    0
   ],
   "group": "Monster_ForlornVessel_Warbanner_NormalAtk",
-  "resetCycle": 0.1,
-  "durabilitySequence": [
+  "resetCycle": 0.1
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1603,21 +1611,21 @@
    0
   ],
   "group": "Monster_ForlornVessel_Chargebow_NormalAtk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
    1,
    0.4,
    0.1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0.2,
+   0,
    0,
    0,
    0
@@ -1631,18 +1639,16 @@
    0
   ],
   "group": "Monster_Darkwraith_Strong_Wind_ChainAtk02",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0.2,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1655,13 +1661,7 @@
    0
   ],
   "group": "Yelan_ExtraAttack",
-  "resetCycle": 0.3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.3
  },
  {
   "damageSequence": [
@@ -1680,6 +1680,32 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -1698,36 +1724,16 @@
    1
   ],
   "group": "Yelan_ElementalBurst",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.2,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.2,
@@ -1740,16 +1746,19 @@
    0
   ],
   "group": "Fafnir_Air_ChargeAtk",
-  "resetCycle": 0.3,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.2,
-   0
-  ]
+  "resetCycle": 0.3
  },
  {
   "damageSequence": [
+   1,
+   0.3,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.3,
    0.1,
@@ -1768,16 +1777,7 @@
    0.1
   ],
   "group": "Fafnir_ElementAtk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0.3,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -1809,6 +1809,15 @@
    0.01,
    0.01
   ],
+  "durabilitySequence": [
+   1,
+   0.3,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
   "enbreakSequence": [
    1,
    0.3,
@@ -1819,19 +1828,24 @@
    0.1
   ],
   "group": "Fafnir_Air_ChestAtk",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.3,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1860,24 +1874,18 @@
    0
   ],
   "group": "Fafnir_Air_WingAtk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -1894,18 +1902,16 @@
    0
   ],
   "group": "Gargoyle_Airborne_Normalatk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.2,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.2,
@@ -1918,16 +1924,19 @@
    0
   ],
   "group": "Gargoyle_Ground_ChargeAtk",
-  "resetCycle": 0.3,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.2,
-   0
-  ]
+  "resetCycle": 0.3
  },
  {
   "damageSequence": [
+   1,
+   0.3,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.3,
    0.1,
@@ -1946,8 +1955,10 @@
    0.1
   ],
   "group": "Gargoyle_ElementAtk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0.3,
    0.1,
@@ -1955,10 +1966,8 @@
    0.1,
    0.1,
    0.1
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0.3,
    0.1,
@@ -1977,19 +1986,23 @@
    0.1
   ],
   "group": "Airborne_ChestAtk",
-  "resetCycle": 0.3,
-  "durabilitySequence": [
-   1,
-   0.3,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 0.3
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -2016,8 +2029,10 @@
    0
   ],
   "group": "Collei_Boomerang_Go",
-  "resetCycle": 5,
-  "durabilitySequence": [
+  "resetCycle": 5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
@@ -2029,10 +2044,8 @@
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -2059,8 +2072,10 @@
    0
   ],
   "group": "Collei_Boomerang_Back",
-  "resetCycle": 5,
-  "durabilitySequence": [
+  "resetCycle": 5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
@@ -2071,11 +2086,10 @@
    0,
    0,
    0,
+   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -2104,7 +2118,20 @@
    0
   ],
   "group": "Fungus_Trois_Atk",
-  "resetCycle": 0.5,
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
+   1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
   "durabilitySequence": [
    1,
    0,
@@ -2118,19 +2145,6 @@
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
-   1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
   ],
   "enbreakSequence": [
    1,
@@ -2147,21 +2161,7 @@
    0
   ],
   "group": "DendroTornado_Atk",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -2177,6 +2177,20 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -2193,21 +2207,7 @@
    1
   ],
   "group": "Tighnari",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -2223,6 +2223,20 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -2239,21 +2253,7 @@
    1
   ],
   "group": "Collei_Elemental_Burst",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -2269,6 +2269,20 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -2285,21 +2299,7 @@
    1
   ],
   "group": "Dori_Elemental_Burst",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -2307,6 +2307,12 @@
    0.5,
    0.25,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -2315,13 +2321,7 @@
    0.1
   ],
   "group": "Monster_Nada_EnergyFire_Bullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -2330,6 +2330,12 @@
    0.25,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0.5,
@@ -2337,13 +2343,7 @@
    0.1
   ],
   "group": "Monster_Nada_EnergySpray",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -2359,6 +2359,20 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -2375,21 +2389,7 @@
    1
   ],
   "group": "Nilou_Sustained_Water",
-  "resetCycle": 1.9,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.9
  },
  {
   "damageSequence": [
@@ -2399,6 +2399,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -2409,15 +2417,7 @@
    1
   ],
   "group": "Monster_Nada_Tile_Ice",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -2427,6 +2427,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -2437,19 +2445,27 @@
    1
   ],
   "group": "Monster_Nada_Tile_Fire",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
    1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "durabilitySequence": [
    1,
    1,
    1,
@@ -2482,26 +2498,19 @@
    1
   ],
   "group": "Cyno_ElementalArt",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -2520,22 +2529,26 @@
    0
   ],
   "group": "Cyno_ElementalArt_Bullet",
-  "resetCycle": 0.2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.2
  },
  {
   "damageSequence": [
    1,
    1,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
    0,
    0,
    0,
@@ -2559,20 +2572,7 @@
    0
   ],
   "group": "Cyno_ElementalArt_Blade",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -2591,6 +2591,32 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -2609,33 +2635,7 @@
    1
   ],
   "group": "Cyno_Constellation_6",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -2646,6 +2646,15 @@
    0.1,
    0,
    0
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -2657,16 +2666,7 @@
    1
   ],
   "group": "Fungus_Amanita_Du_Anudatta_ShootBullet",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -2675,6 +2675,14 @@
    0.3,
    0.2,
    0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
    0
   ],
   "enbreakSequence": [
@@ -2686,18 +2694,18 @@
    1
   ],
   "group": "Effigy_Fire_BurningGround_Elite",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -2714,15 +2722,7 @@
    0
   ],
   "group": "Eremite_Longbow_DropAttack_Wind",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -2734,6 +2734,15 @@
    0.2,
    0
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -2744,16 +2753,7 @@
    0
   ],
   "group": "Eremite_Katar_RockBomb_Rock",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -2765,6 +2765,16 @@
    1,
    1,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
    0,
    0,
    0,
@@ -2787,17 +2797,7 @@
    1
   ],
   "group": "ElementReaction_Burning_Attenuation",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -2809,6 +2809,16 @@
    0.1,
    0,
    0
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -2821,17 +2831,7 @@
    0
   ],
   "group": "Monster_Fungus_Raptor_ChargeAttack",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -2840,6 +2840,13 @@
    0.5,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -2850,14 +2857,7 @@
    1
   ],
   "group": "Monster_Fungus_Raptor_ShootAttack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -2872,6 +2872,18 @@
    0.01,
    0.01
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -2885,19 +2897,7 @@
    1
   ],
   "group": "Monster_Fungus_Raptor_PowerAttack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -2906,6 +2906,12 @@
    0.5,
    0.5
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -2913,13 +2919,7 @@
    1
   ],
   "group": "Monster_Fungus_Raptor_ConfuseMeleeAttack",
-  "resetCycle": 6,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 6
  },
  {
   "damageSequence": [
@@ -2933,6 +2933,24 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -2947,25 +2965,7 @@
    1
   ],
   "group": "FungusFight_General",
-  "resetCycle": 5,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 5
  },
  {
   "damageSequence": [
@@ -2979,6 +2979,28 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -2993,8 +3015,10 @@
    1
   ],
   "group": "FungusFight_Trois_FireRing",
-  "resetCycle": 4,
-  "durabilitySequence": [
+  "resetCycle": 4
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
@@ -3011,14 +3035,9 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -3057,26 +3076,7 @@
    0
   ],
   "group": "Monster_Gadget_Attenuation_01",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -3105,6 +3105,32 @@
    0.05,
    0.05
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -3132,36 +3158,18 @@
    1
   ],
   "group": "Effigy_Ice_RangeAtk",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    1,
@@ -3178,15 +3186,7 @@
    0
   ],
   "group": "Effigy_Fire_Elite_MultiAtk1",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -3202,6 +3202,20 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -3218,21 +3232,7 @@
    1
   ],
   "group": "Layla_ElementalArt_Bullet",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -3257,6 +3257,19 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1.5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -3282,20 +3295,7 @@
    1
   ],
   "group": "Nahida_Chain_Normal",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1.5,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -3311,6 +3311,20 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -3327,27 +3341,18 @@
    1
   ],
   "group": "Nahida_Chain_Constellation",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
    1,
    0.5,
    0.25
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -3356,12 +3361,7 @@
    0
   ],
   "group": "Monster_Nada_LaserArray",
-  "resetCycle": 1.6,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1.6
  },
  {
   "damageSequence": [
@@ -3380,6 +3380,32 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -3398,13 +3424,28 @@
    1
   ],
   "group": "Barbara_WetShield",
-  "resetCycle": 2.5,
+  "resetCycle": 2.5
+ },
+ {
+  "damageSequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "durabilitySequence": [
    1,
-   0,
-   0,
-   1,
-   0,
    0,
    0,
    0,
@@ -3424,25 +3465,6 @@
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
   ],
   "enbreakSequence": [
    1,
@@ -3461,7 +3483,26 @@
    1
   ],
   "group": "Wanderer_PermanentSkill_2",
-  "resetCycle": 1,
+  "resetCycle": 1
+ },
+ {
+  "damageSequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "durabilitySequence": [
    1,
    0,
@@ -3483,25 +3524,6 @@
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
   ],
   "enbreakSequence": [
    1,
@@ -3520,29 +3542,7 @@
    1
   ],
   "group": "Wanderer_Constellation_6",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -3556,6 +3556,18 @@
    0.01,
    0.01,
    0.01
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -3570,19 +3582,7 @@
    1
   ],
   "group": "Sandworm_Stage02_TailStormAttack",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
@@ -3593,6 +3593,14 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -3602,15 +3610,7 @@
    1
   ],
   "group": "Sandworm_Stage02_DrillRushAttackBullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -3623,6 +3623,16 @@
    0.01,
    0.01
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -3634,17 +3644,7 @@
    1
   ],
   "group": "Sandworm_Stage02_TailVerticalShootBullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -3656,6 +3656,15 @@
    0.1,
    0.01
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -3666,16 +3675,7 @@
    1
   ],
   "group": "Sandworm_Stage02_FlyingAttackBullet",
-  "resetCycle": 7,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 7
  },
  {
   "damageSequence": [
@@ -3686,6 +3686,14 @@
    0.01,
    0.01
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -3695,34 +3703,35 @@
    1
   ],
   "group": "Sandworm_Stage01_ShootAttackBullet",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
    1,
    0.25
   ],
+  "durabilitySequence": [
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Eremite_Dancer_BoomerangBullet",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   1
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
+   1,
+   1,
+   0.5,
+   0.5,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    1,
    0.5,
@@ -3741,19 +3750,16 @@
    1
   ],
   "group": "Eremite_Chrysopelea_ComboAttack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   0.5,
-   0.5,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.25,
+   0.25,
+   0.25
+  ],
+  "durabilitySequence": [
    1,
    0.25,
    0.25,
@@ -3766,16 +3772,28 @@
    1
   ],
   "group": "Eremite_Oracle_FunneAttack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.25,
-   0.25,
-   0.25
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   1,
+   0.5,
+   0.25,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    1,
    0.5,
@@ -3812,28 +3830,16 @@
    0.1
   ],
   "group": "Vulture_Sacred_Attack05",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   0.5,
-   0.25,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.25,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.25,
@@ -3846,16 +3852,16 @@
    0
   ],
   "group": "Hilistray_Water_SlimeAtk",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.25,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -3868,16 +3874,16 @@
    0
   ],
   "group": "Hilistray_Water_SpecialAtk_Bubble",
-  "resetCycle": 0.2,
-  "durabilitySequence": [
+  "resetCycle": 0.2
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -3890,16 +3896,16 @@
    0
   ],
   "group": "Hilistray_Wind_Syuriken01",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -3912,13 +3918,7 @@
    0
   ],
   "group": "Hilistray_Wind_SpecialAtk",
-  "resetCycle": 0.2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.2
  },
  {
   "damageSequence": [
@@ -3928,6 +3928,13 @@
    0.15,
    0.15
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -3936,17 +3943,22 @@
    1
   ],
   "group": "Darkwraith_Fat_Rock_Whirlwind",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -3971,19 +3983,7 @@
    0
   ],
   "group": "Universal_RushAttack",
-  "resetCycle": 0.6,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.6
  },
  {
   "damageSequence": [
@@ -4002,6 +4002,32 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -4020,33 +4046,7 @@
    1
   ],
   "group": "Alhatham_ForlornLotus",
-  "resetCycle": 12,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 12
  },
  {
   "damageSequence": [
@@ -4055,6 +4055,12 @@
    0.2,
    0.2
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -4062,13 +4068,7 @@
    1
   ],
   "group": "Invoker_Archdeacon_MagicBall",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -4078,6 +4078,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -4088,15 +4096,7 @@
    1
   ],
   "group": "Yaoyao_GrassAttack",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -4106,6 +4106,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -4116,15 +4124,7 @@
    1
   ],
   "group": "Yaoyao_ElementalBurst",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -4143,6 +4143,23 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -4161,24 +4178,7 @@
    1
   ],
   "group": "Alhatham_ExtraAttack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -4189,6 +4189,15 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -4200,16 +4209,7 @@
    1
   ],
   "group": "FungusFightV2_Seq1",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -4220,6 +4220,15 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -4231,16 +4240,7 @@
    1
   ],
   "group": "FungusFightV2_Seq2",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -4249,6 +4249,12 @@
    0.2,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -4256,13 +4262,7 @@
    1
   ],
   "group": "Tortoise_Attack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -4271,6 +4271,12 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0,
@@ -4278,16 +4284,27 @@
    0
   ],
   "group": "Apep_Stage1_CrashAttack",
-  "resetCycle": 5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 5
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.25,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.25,
@@ -4322,27 +4339,36 @@
    0.1
   ],
   "group": "Apep_Bullet_Attenuation",
-  "resetCycle": 5,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.25,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 5
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -4395,36 +4421,28 @@
    0
   ],
   "group": "Apep_Stage3_UltAttack",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
+   1,
+   1,
+   0.5,
+   0.25,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    1,
    0.5,
@@ -4461,28 +4479,16 @@
    0.1
   ],
   "group": "Nutcracker_Stage1_ThrowFemale",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   0.5,
-   0.25,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -4495,16 +4501,16 @@
    0
   ],
   "group": "Nutcracker_Stage1_MaleCircle1",
-  "resetCycle": 1,
-  "durabilitySequence": [
+  "resetCycle": 1
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -4517,16 +4523,16 @@
    0
   ],
   "group": "Nutcracker_Stage1_MaleCircle2",
-  "resetCycle": 1,
-  "durabilitySequence": [
+  "resetCycle": 1
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -4539,19 +4545,18 @@
    0
   ],
   "group": "Nutcracker_Stage1_IcePierce",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
    1,
    0.2,
    0.2
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -4559,12 +4564,7 @@
    1
   ],
   "group": "Nutcracker_Stage2_Route1_Start",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -4572,18 +4572,18 @@
    0.2,
    0.2
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
    1
   ],
   "group": "Nutcracker_Stage2_Route1_Back",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -4594,6 +4594,14 @@
    0.2,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -4603,34 +4611,32 @@
    0.5
   ],
   "group": "Nutcracker_Stage2_Route2_Start",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
    1,
    0.25
   ],
+  "durabilitySequence": [
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    0.5
   ],
   "group": "Nutcracker_Stage2_Route2_Far",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.1,
@@ -4643,16 +4649,14 @@
    0.5
   ],
   "group": "Nutcracker_Stage2_Route2_Back1",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.1
   ],
@@ -4661,11 +4665,7 @@
    1
   ],
   "group": "Nutcracker_Stage2_Route2_Back2",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0.1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -4675,6 +4675,13 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0,
@@ -4683,14 +4690,7 @@
    0
   ],
   "group": "Panther_Sacred_Attack03",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -4709,6 +4709,19 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -4727,20 +4740,7 @@
    1
   ],
   "group": "Baizhuer_ElementalArt",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -4759,6 +4759,19 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -4777,20 +4790,7 @@
    1
   ],
   "group": "Baizhuer_Talent",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
@@ -4799,6 +4799,12 @@
    0.3,
    0.2
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -4806,16 +4812,17 @@
    1
   ],
   "group": "Apep_Underling_ChaseAttack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.2,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.2,
@@ -4829,17 +4836,16 @@
    1
   ],
   "group": "Bradamante_Attack01",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.2,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
+   1,
+   0.3,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.3,
    0.1,
@@ -4852,16 +4858,19 @@
    1
   ],
   "group": "Bradamante_Attack03",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.3,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.2,
+   0.1,
+   0.1,
+   0.1,
+   0.01
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.2,
@@ -4877,19 +4886,16 @@
    1
   ],
   "group": "Ruggiero02_Attack01",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.2,
-   0.1,
-   0.1,
-   0.1,
-   0.01
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.7,
+   0.5,
+   0.2
+  ],
+  "durabilitySequence": [
    1,
    0.7,
    0.5,
@@ -4902,29 +4908,23 @@
    1
   ],
   "group": "Ruggiero02_Attack02",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.7,
-   0.5,
-   0.2
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    0.25
   ],
+  "durabilitySequence": [
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Fafnir_Air_NormalAtk_Area",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   1
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -4932,21 +4932,28 @@
    0.2,
    0.05
   ],
+  "durabilitySequence": [
+   1,
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    0,
    0
   ],
   "group": "Fafnir_Air_NormalAtk_RockBullet",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
+   1,
+   0.2,
+   0.1,
+   0.1,
+   0.01
+  ],
+  "durabilitySequence": [
    1,
    0.2,
    0.1,
@@ -4961,17 +4968,14 @@
    0.01
   ],
   "group": "Excavator_Ousia_MeleeAttack01",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.2,
-   0.1,
-   0.1,
-   0.01
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.5
+  ],
+  "durabilitySequence": [
    1,
    0.5
   ],
@@ -4980,11 +4984,7 @@
    0.5
   ],
   "group": "Excavator_Ousia_NoramlAttack01",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0.5
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -4993,6 +4993,13 @@
    0.25,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -5002,17 +5009,16 @@
    0.1
   ],
   "group": "Excavator_Pneuma_RangeAttack01",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0.3,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.3,
    0.1,
@@ -5025,16 +5031,16 @@
    0.1
   ],
   "group": "Excavator_Normal_NormalAttack01",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.3,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.3,
+   0.04,
+   0.01
+  ],
+  "durabilitySequence": [
    1,
    0.3,
    0.04,
@@ -5047,16 +5053,16 @@
    0.01
   ],
   "group": "Assimilator_Pneumal_RangeAttack01",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0.3,
-   0.04,
-   0.01
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
+   1,
+   0.25,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.25,
    0.1,
@@ -5069,16 +5075,27 @@
    0.1
   ],
   "group": "Assimilator_Ousia_MeleeAttack01",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.25,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.25,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.25,
@@ -5113,27 +5130,19 @@
    0.1
   ],
   "group": "FauneAbyssale_HermitCrab_Primo_FireBullet",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.25,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -5152,19 +5161,27 @@
    0
   ],
   "group": "FauneAbyssale_HermitCrab_Primo_NormalAttack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.1,
    0.1,
@@ -5199,27 +5216,19 @@
    0.1
   ],
   "group": "FauneAbyssale_HermitCrab_Primo_FireAttack",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -5238,16 +5247,7 @@
    0
   ],
   "group": "FauneAbyssale_HermitCrab_Primo_Tile",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -5259,6 +5259,16 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -5271,17 +5281,7 @@
    1
   ],
   "group": "Player_Water_Sustained_Shooting",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -5297,6 +5297,20 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -5313,21 +5327,7 @@
    1
   ],
   "group": "Player_Water_Burst_Bullet",
-  "resetCycle": 8,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 8
  },
  {
   "damageSequence": [
@@ -5345,6 +5345,22 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -5363,23 +5379,7 @@
    1
   ],
   "group": "Ovacua_Chaos_HeavyShoot",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -5397,6 +5397,22 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -5415,26 +5431,17 @@
    0.1
   ],
   "group": "Ovacua_Chaos_GrowthBullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0,
@@ -5449,17 +5456,16 @@
    0
   ],
   "group": "SeaHorse_Primo_HitProtection",
-  "resetCycle": 1.2,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.2
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -5472,16 +5478,15 @@
    0
   ],
   "group": "ElementReaction_Damage_Attenuation_Furnace",
-  "resetCycle": 0.25,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.25
  },
  {
   "damageSequence": [
+   1,
+   0.2,
+   0.05
+  ],
+  "durabilitySequence": [
    1,
    0.2,
    0.05
@@ -5492,15 +5497,15 @@
    0.05
   ],
   "group": "FauneAbyssale_HermitCrab_Mature_Whirl",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.2,
-   0.05
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.3,
+   0.2
+  ],
+  "durabilitySequence": [
    1,
    0.3,
    0.2
@@ -5511,15 +5516,16 @@
    0.2
   ],
   "group": "FauneAbyssale_Seal_Attack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0.3,
-   0.2
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -5532,13 +5538,7 @@
    0
   ],
   "group": "Activity_InspirationSpurt_CJB",
-  "resetCycle": 5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 5
  },
  {
   "damageSequence": [
@@ -5548,6 +5548,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -5558,18 +5566,28 @@
    1
   ],
   "group": "Avatar_Liney_ExtraAttack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0.5,
+   0,
+   0.18,
+   0,
+   0.16,
+   0,
+   0.14,
+   0,
+   0.12,
+   0,
+   0.1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0.5,
@@ -5606,28 +5624,35 @@
    0
   ],
   "group": "SeaHorse_Primo_FishBarrage",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   0,
-   0.5,
-   0,
-   0.18,
-   0,
-   0.16,
-   0,
-   0.14,
-   0,
-   0.12,
-   0,
-   0.1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.25,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.25,
@@ -5678,8 +5703,10 @@
    0.1
   ],
   "group": "Gravitas_MissilesAttack01_Bullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
+  "resetCycle": 2
+ },
+ {
+  "damageSequence": [
    1,
    0.5,
    0.25,
@@ -5703,10 +5730,8 @@
    0.1,
    0.1,
    0.1
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.25,
@@ -5757,8 +5782,10 @@
    0.1
   ],
   "group": "Gravitas_LayerAttack01_Bullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
+  "resetCycle": 2
+ },
+ {
+  "damageSequence": [
    1,
    0.5,
    0.25,
@@ -5782,10 +5809,8 @@
    0.1,
    0.1,
    0.1
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.25,
@@ -5836,20 +5861,13 @@
    0.1
   ],
   "group": "Gravitas_BoomingArea_Bullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
+  "resetCycle": 2
+ },
+ {
+  "damageSequence": [
    1,
-   0.5,
-   0.25,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
+   0.2,
+   0.2,
    0.1,
    0.1,
    0.1,
@@ -5861,10 +5879,8 @@
    0.1,
    0.1,
    0.1
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0.2,
    0.2,
@@ -5897,26 +5913,15 @@
    0.1
   ],
   "group": "Gravitas_RockBullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.2,
-   0.2,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.5
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.5
@@ -5927,15 +5932,16 @@
    0.5
   ],
   "group": "Gravitas_ImpactAttack01",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.5
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0.5,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.1,
@@ -5948,16 +5954,16 @@
    1
   ],
   "group": "Pylon_Gravitas_RangeAttack",
-  "resetCycle": 0.8,
-  "durabilitySequence": [
+  "resetCycle": 0.8
+ },
+ {
+  "damageSequence": [
    1,
    0.5,
    0.1,
    0.1
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0.5,
    0.1,
@@ -5970,13 +5976,7 @@
    1
   ],
   "group": "Pylon_Gravitas_RockWaveAttack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0.5,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -5986,6 +5986,15 @@
    1,
    1,
    1,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "enbreakSequence": [
@@ -5998,8 +6007,10 @@
    0
   ],
   "group": "FauneAbyssale_SeaHorse_Primo_Tile",
-  "resetCycle": 3,
-  "durabilitySequence": [
+  "resetCycle": 3
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
@@ -6007,10 +6018,8 @@
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -6029,16 +6038,7 @@
    0
   ],
   "group": "SeaHorse_Primo_HitProtection_Multi",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -6046,6 +6046,14 @@
    0.5,
    0.25,
    0.25,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
    0,
    0
   ],
@@ -6058,15 +6066,7 @@
    1
   ],
   "group": "FungusFightV3_Seq3",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -6082,6 +6082,32 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -6098,7 +6124,23 @@
    1
   ],
   "group": "Furina_Octopus",
-  "resetCycle": 30,
+  "resetCycle": 30
+ },
+ {
+  "damageSequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "durabilitySequence": [
    1,
    0,
@@ -6124,22 +6166,6 @@
    0,
    1,
    0
-  ]
- },
- {
-  "damageSequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
   ],
   "enbreakSequence": [
    1,
@@ -6156,33 +6182,7 @@
    1
   ],
   "group": "Furina_SeaHorse",
-  "resetCycle": 30,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 30
  },
  {
   "damageSequence": [
@@ -6198,6 +6198,18 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -6214,19 +6226,7 @@
    1
   ],
   "group": "Charlotte_ArtDot",
-  "resetCycle": 12,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 12
  },
  {
   "damageSequence": [
@@ -6242,6 +6242,16 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -6258,17 +6268,7 @@
    1
   ],
   "group": "Charlotte_BurstCamera",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
@@ -6277,6 +6277,12 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -6284,13 +6290,7 @@
    1
   ],
   "group": "Bradamante_Attack02",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -6299,6 +6299,21 @@
    0.5,
    0.5,
    0.5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -6324,22 +6339,7 @@
    1
   ],
   "group": "Ptahur_Devourer_BackFire_Bullet",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -6352,6 +6352,21 @@
    0.5,
    0.5,
    0.5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -6373,8 +6388,10 @@
    1
   ],
   "group": "Ptahur_Devourer_WideRangeAttack_Bullet",
-  "resetCycle": 5,
-  "durabilitySequence": [
+  "resetCycle": 5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
@@ -6383,15 +6400,9 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -6414,21 +6425,15 @@
    1
   ],
   "group": "Monster_Ptahur_Panther_Attack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0
@@ -6439,15 +6444,16 @@
    1
   ],
   "group": "Monster_Rocky_ElectricBomb",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -6460,13 +6466,7 @@
    0
   ],
   "group": "Narcissusborn_SingleAttack",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -6478,6 +6478,16 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -6490,17 +6500,7 @@
    0
   ],
   "group": "Chevreuse_ElementalBurst",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -6508,6 +6508,12 @@
    0.1,
    0.1,
    0.1,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
    0,
    0
   ],
@@ -6518,13 +6524,7 @@
    1
   ],
   "group": "Golem_Centaur_Attack02",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -6532,6 +6532,12 @@
    0.1,
    0.1,
    0.1,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
    0,
    0
   ],
@@ -6542,13 +6548,7 @@
    1
   ],
   "group": "Golem_Centaur_Attack03",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -6556,6 +6556,12 @@
    0.1,
    0.1,
    0.1,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
    0,
    0
   ],
@@ -6566,13 +6572,7 @@
    1
   ],
   "group": "Golem_Centaur_Attack05",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -6600,6 +6600,32 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -6628,33 +6654,7 @@
    1
   ],
   "group": "Avatar_Navia_Burst",
-  "resetCycle": 12,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 12
  },
  {
   "damageSequence": [
@@ -6671,6 +6671,21 @@
    0.01,
    0.01,
    0.01
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -6688,22 +6703,7 @@
    0.1
   ],
   "group": "Drake_Rock_Fire_Breathe",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -6720,6 +6720,21 @@
    0.01,
    0.01,
    0.01
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -6737,22 +6752,7 @@
    1
   ],
   "group": "Drake_Rock_Fire_CrushAtk",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -6769,6 +6769,21 @@
    0.01,
    0.01,
    0.01
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -6786,22 +6801,7 @@
    0.1
   ],
   "group": "Drake_Rock_Ice_Breathe",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -6819,6 +6819,21 @@
    0.01,
    0.01
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -6835,22 +6850,7 @@
    1
   ],
   "group": "Drake_Rock_Ice_CrushAtk",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -6860,6 +6860,13 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -6868,17 +6875,19 @@
    1
   ],
   "group": "Drake_Rock_Ice_GadgetExplode",
-  "resetCycle": 1,
-  "durabilitySequence": [
+  "resetCycle": 1
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
+   0,
+   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -6897,16 +6906,7 @@
    0
   ],
   "group": "Liuyun_ExtraAttack",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -6915,6 +6915,12 @@
    0.2,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -6922,16 +6928,14 @@
    1
   ],
   "group": "Hermit_WindAttack_Blade",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -6940,11 +6944,7 @@
    0
   ],
   "group": "Striped_Attack03",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -6953,6 +6953,13 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -6962,14 +6969,7 @@
    1
   ],
   "group": "Chiori_ElementArt",
-  "resetCycle": 1.9,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.9
  },
  {
   "damageSequence": [
@@ -6977,18 +6977,18 @@
    0.5,
    0.5
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0,
    0
   ],
   "group": "Drake_Deepsea_WaterBall",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -6998,6 +6998,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7008,15 +7016,7 @@
    1
   ],
   "group": "Monster_MvM",
-  "resetCycle": 5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 5
  },
  {
   "damageSequence": [
@@ -7025,6 +7025,18 @@
    0.2,
    0.1,
    0.1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -7044,22 +7056,18 @@
    0
   ],
   "group": "Fungus_Raptor_BossEvent_DecayExplode",
-  "resetCycle": 3,
-  "durabilitySequence": [
+  "resetCycle": 3
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -7076,21 +7084,18 @@
    0
   ],
   "group": "Hermit_UltAttack_FinalPulse",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    0.25,
    0.25
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -7098,12 +7103,7 @@
    1
   ],
   "group": "Nihil_NormalAttack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -7112,6 +7112,13 @@
    0.5,
    0.25,
    0.25
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -7121,14 +7128,7 @@
    1
   ],
   "group": "Nihil_RageAttack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -7136,23 +7136,29 @@
    0.5,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
    1
   ],
   "group": "Animal_Tortoise_Electric_RushAtk",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
    1,
    0.3,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
    0,
    0
   ],
@@ -7163,13 +7169,7 @@
    0
   ],
   "group": "Regisvine_SurroundingFire",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -7178,6 +7178,28 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7187,29 +7209,7 @@
    1
   ],
   "group": "Arlecchino_ElementalArt",
-  "resetCycle": 10,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 10
  },
  {
   "damageSequence": [
@@ -7226,6 +7226,21 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7243,22 +7258,7 @@
    1
   ],
   "group": "Sigewinne_ElementalArt",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -7275,6 +7275,21 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7292,22 +7307,7 @@
    0.5
   ],
   "group": "Sigewinne_ElementalBurst",
-  "resetCycle": 1.9,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.9
  },
  {
   "damageSequence": [
@@ -7324,6 +7324,32 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7342,36 +7368,18 @@
    1
   ],
   "group": "Clorinde_ElementalArt",
-  "resetCycle": 1,
-  "durabilitySequence": [
+  "resetCycle": 1
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -7388,15 +7396,7 @@
    0
   ],
   "group": "Lava_Common",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -7404,6 +7404,12 @@
    0.25,
    0.25,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7412,13 +7418,7 @@
    1
   ],
   "group": "Animal_Tortoise_Electric_Lightning",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -7427,6 +7427,12 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -7434,13 +7440,7 @@
    1
   ],
   "group": "ToothTrap_Attack02",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -7450,6 +7450,12 @@
    0.2,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -7457,32 +7463,30 @@
    1
   ],
   "group": "ToothTrap_Attack03",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Emilie_ElementalArt_Bullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -7491,14 +7495,16 @@
    0
   ],
   "group": "Emilie_ElementalArt_Bullet_Talent",
-  "resetCycle": 1.3,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1.3
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -7511,13 +7517,7 @@
    0
   ],
   "group": "Sethos_LightningArrow",
-  "resetCycle": 0.1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.1
  },
  {
   "damageSequence": [
@@ -7527,6 +7527,14 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7537,7 +7545,14 @@
    0
   ],
   "group": "Lava_Liquid_MagmaJet",
-  "resetCycle": 0.5,
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
+   1,
+   0.5,
+   0.1
+  ],
   "durabilitySequence": [
    1,
    0,
@@ -7545,13 +7560,6 @@
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
-   1,
-   0.5,
-   0.1
   ],
   "enbreakSequence": [
    1,
@@ -7562,18 +7570,16 @@
    0
   ],
   "group": "Lava_Solid_SmashAttack",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -7586,35 +7592,34 @@
    0
   ],
   "group": "Flamingo_Primo_NormalAtk01",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
    1,
    0.5
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    0.5
   ],
   "group": "Flamingo_Primo_NormalAtk03_Circle",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
    1,
    0.2,
    0.2
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7622,28 +7627,23 @@
    0.2
   ],
   "group": "Flamingo_Primo_NormalAtk03_Rush",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    0.5
   ],
+  "durabilitySequence": [
+   1,
+   0
+  ],
   "enbreakSequence": [
    1,
    0.5
   ],
   "group": "Flamingo_Primo_ChargeAtk",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -7675,6 +7675,15 @@
    0.01,
    0.01
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0.4,
@@ -7685,16 +7694,7 @@
    0.1
   ],
   "group": "Flamingo_Primo_Shoot",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -7703,6 +7703,12 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0.2,
@@ -7710,13 +7716,7 @@
    0.1
   ],
   "group": "Flamingo_Primo_Swoop_Damage",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -7727,6 +7727,14 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0,
@@ -7736,15 +7744,7 @@
    0
   ],
   "group": "Monster_Slingshot_ShrapnelShoot",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -7752,18 +7752,18 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
    1
   ],
   "group": "HookWalker_Primo_Whirl",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -7782,6 +7782,23 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7801,24 +7818,7 @@
    0.1
   ],
   "group": "Tribalwarrior_Female_Standard_Launcher_HookWalker_TribalUlt",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -7829,6 +7829,15 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7840,19 +7849,17 @@
    0.1
   ],
   "group": "Tribalwarrior_Female_Standard_Launcher_HookWalker_Shoot",
-  "resetCycle": 1,
-  "durabilitySequence": [
+  "resetCycle": 1
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
-   0,
-   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -7867,17 +7874,28 @@
    0
   ],
   "group": "Natsaurus_Mosasaurus_ShootAttackBullet",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   1,
+   0.5,
+   0.25,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
    1,
    1,
    0.5,
@@ -7914,25 +7932,7 @@
    0.1
   ],
   "group": "Wayob_Flamingo_02_SummonAttack2",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   0.5,
-   0.25,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -7944,6 +7944,12 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7952,13 +7958,7 @@
    1
   ],
   "group": "Kinich_Eart_Normal_Bullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -7966,6 +7966,12 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -7974,16 +7980,14 @@
    1
   ],
   "group": "Kinich_Eart_Final_Bullet",
-  "resetCycle": 1.2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.2
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -7992,11 +7996,7 @@
    1
   ],
   "group": "Monster_Launcher_Mosasaurus_RangedAttack01",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -8004,18 +8004,18 @@
    0.25,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
    1
   ],
   "group": "Shougun_Pole_ElectricEye",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -8028,6 +8028,16 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0,
@@ -8039,17 +8049,7 @@
    0
   ],
   "group": "Tribalwarrior_Shamansaurus_GuidanceShot",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -8059,6 +8059,13 @@
    0.5,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0.5,
@@ -8067,14 +8074,7 @@
    0.1
   ],
   "group": "DragonClaw_ClawCombo_Bullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -8085,6 +8085,13 @@
    0.1,
    0.01
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0.5,
@@ -8093,17 +8100,18 @@
    0.1
   ],
   "group": "DragonClaw_TrackingLaser_Bullet",
-  "resetCycle": 1,
-  "durabilitySequence": [
+  "resetCycle": 1
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
+   0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -8120,18 +8128,14 @@
    0
   ],
   "group": "DragonClaw_Common",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -8140,14 +8144,14 @@
    0
   ],
   "group": "Monster_TribalWarrior_Male_Standard_Powermaul_Drillhead_TribalUlt",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -8156,14 +8160,28 @@
    0
   ],
   "group": "Monster_TribalWarrior_Male_Strong_Chainsword_Drillhead_TribalUlt",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -8200,25 +8218,7 @@
    0
   ],
   "group": "Monster_Natsaurus_Mosasaurus_RushAttack",
-  "resetCycle": 3.6,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3.6
  },
  {
   "damageSequence": [
@@ -8227,6 +8227,13 @@
    0.25,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8236,46 +8243,39 @@
    0.1
   ],
   "group": "Tribalwarrior_Female_Slim_Slingshot_Flamingo_ShrapnelShoot",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Flamingo_Small_NormalAtk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Flamingo_Normal_NormalAtk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -8283,6 +8283,12 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8291,13 +8297,7 @@
    1
   ],
   "group": "Activity_RoleCombat_Blessing_RockAOE",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -8317,6 +8317,24 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8337,25 +8355,7 @@
    0.1
   ],
   "group": "Vulture_Sacred_Attack05_MvM",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -8371,6 +8371,15 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8387,16 +8396,7 @@
    1
   ],
   "group": "Olorun_ElementalArt",
-  "resetCycle": 8,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 8
  },
  {
   "damageSequence": [
@@ -8412,6 +8412,15 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8428,16 +8437,7 @@
    1
   ],
   "group": "Olorun_ElementalBurst",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -8447,6 +8447,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8457,31 +8465,23 @@
    1
   ],
   "group": "Chasca_MultiAimAttack_Base",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Chasca_MultiAimAttack_Extra",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -8491,6 +8491,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8501,15 +8509,7 @@
    1
   ],
   "group": "Chasca_MultiAimAttack_ElementalBurst",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -8517,6 +8517,12 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8525,13 +8531,7 @@
    1
   ],
   "group": "RoleCombat_Blessing_SwirlElectric_Thunder",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -8539,6 +8539,12 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8547,16 +8553,15 @@
    1
   ],
   "group": "RoleCombat_Blessing_SwirlWater_Tornado",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0
@@ -8567,28 +8572,23 @@
    1
   ],
   "group": "Vehicle_Bisonsaurus_SprintAttack",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
    1,
    1
   ],
+  "durabilitySequence": [
+   1,
+   0
+  ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Citlali_Storm",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -8598,6 +8598,13 @@
    0.2,
    0.2
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0,
@@ -8606,20 +8613,18 @@
    0
   ],
   "group": "Tribalwarrior_Launcher_Shamansaurus",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
    1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8627,12 +8632,7 @@
    1
   ],
   "group": "Natsaurus_Shamansaurus_Normal",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -8640,6 +8640,12 @@
    0.25,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8648,13 +8654,7 @@
    0.1
   ],
   "group": "Monster_TheAbyssXiuhcoatl_RangeAtk_OnGround",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -8664,6 +8664,14 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8674,21 +8682,18 @@
    1
   ],
   "group": "Monster_TheAbyssXiuhcoatl_FireBlast",
-  "resetCycle": 10,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 10
  },
  {
   "damageSequence": [
    1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8696,12 +8701,7 @@
    1
   ],
   "group": "TheAbyssXiuhcoatl_Summon_Underling_RangeAtkBulletHit",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -8709,6 +8709,12 @@
    0.25,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8717,13 +8723,7 @@
    1
   ],
   "group": "Monster_TheAbyssXiuhcoatl_FireCut_Bullet01",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -8731,6 +8731,12 @@
    0.25,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8739,13 +8745,7 @@
    1
   ],
   "group": "Monster_TheAbyssXiuhcoatl_FireCut_Bullet02",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -8754,6 +8754,12 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0.25,
@@ -8761,13 +8767,7 @@
    0.1
   ],
   "group": "TheAbyssXiuhcoatl_RangeAtk_InAir_Damage",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -8777,6 +8777,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8787,15 +8795,7 @@
    1
   ],
   "group": "Monster_TheAbyssXiuhcoatl_Tile_Fire",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -8805,6 +8805,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8815,15 +8823,7 @@
    1
   ],
   "group": "Monster_TheAbyssXiuhcoatl_Tile_Abyss",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -8836,6 +8836,12 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -8844,13 +8850,7 @@
    1
   ],
   "group": "Monster_TheAbyssXiuhcoatl_LoseHp_MultiAtkBullet",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -8859,6 +8859,12 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -8866,80 +8872,81 @@
    1
   ],
   "group": "Monster_TheAbyssXiuhcoatl_LoseHp_RushAtk_InAir_AreaAtk",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
    1,
    0.5
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack1",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
    1,
    0.5
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack2",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
    1,
    0.5
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack3",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
    1,
    0.5
   ],
+  "durabilitySequence": [
+   1,
+   0
+  ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_TribalUlt",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -8954,14 +8961,7 @@
    1
   ],
   "group": "Tribalwarrior_Bisonsaurus_TribeUlt",
-  "resetCycle": 0.8,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.8
  },
  {
   "damageSequence": [
@@ -8969,18 +8969,18 @@
    0.5,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
    1
   ],
   "group": "Animal_Penguin_03_RotateAtk",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -8988,18 +8988,18 @@
    0.2,
    0.2
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0,
    0
   ],
   "group": "Animal_Penguin_03_NormalAtk_Triple",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -9007,6 +9007,12 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9015,13 +9021,7 @@
    1
   ],
   "group": "Mizuki_Eart_Attack",
-  "resetCycle": 1.2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.2
  },
  {
   "damageSequence": [
@@ -9040,6 +9040,32 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9058,7 +9084,26 @@
    1
   ],
   "group": "Lanyan_ElementalArt",
-  "resetCycle": 2.5,
+  "resetCycle": 2.5
+ },
+ {
+  "damageSequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
   "durabilitySequence": [
    1,
    0,
@@ -9084,25 +9129,6 @@
    1,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
   ],
   "enbreakSequence": [
    1,
@@ -9121,33 +9147,7 @@
    1
   ],
   "group": "Lanyan_ElementalArt_Mix",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -9155,6 +9155,12 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9163,16 +9169,14 @@
    1
   ],
   "group": "RoleCombat_Blessing_Freeze_Impact",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -9181,16 +9185,18 @@
    0
   ],
   "group": "Monster_LavaTitan_Common",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
    1,
    0.15
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9199,16 +9205,14 @@
    0.1
   ],
   "group": "Monster_LavaTitan_BallCannon",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -9217,11 +9221,7 @@
    0
   ],
   "group": "Monster_Bisonsaurus_RushAttack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -9243,6 +9243,26 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9265,43 +9285,23 @@
    1
   ],
   "group": "Ifa_Eart_Bullet",
-  "resetCycle": 12,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 12
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Ifa_Burst_ExtraHit",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -9310,6 +9310,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9319,15 +9327,7 @@
    1
   ],
   "group": "Escoffier_ElementalArt",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -9338,6 +9338,14 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -9347,15 +9355,7 @@
    1
   ],
   "group": "GiantChess_King_Flame",
-  "resetCycle": 1.2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1.2
  },
  {
   "damageSequence": [
@@ -9365,6 +9365,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9375,18 +9383,19 @@
    1
   ],
   "group": "Monster_AutoChess",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -9405,16 +9414,7 @@
    0
   ],
   "group": "Iansan_ElementalArt",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -9443,6 +9443,33 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9472,50 +9499,23 @@
    1
   ],
   "group": "Fatuimecha_GatlingAtk",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
    1,
    0.5
   ],
+  "durabilitySequence": [
+   1,
+   0
+  ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Fatuimecha_CannonAtk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -9529,6 +9529,18 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9543,22 +9555,14 @@
    1
   ],
   "group": "Fatuimecha_SawChargeAtk",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -9567,11 +9571,7 @@
    0
   ],
   "group": "Fatuimecha_SawSpecialAtk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -9586,6 +9586,18 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -9599,22 +9611,14 @@
    1
   ],
   "group": "Fatuimecha_SawBothSpecialAtk_WheelAtk",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -9623,11 +9627,7 @@
    0
   ],
   "group": "Fatuimecha_SawBothSpecialAtk_Final",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -9636,6 +9636,12 @@
    0.3,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -9643,16 +9649,19 @@
    1
   ],
   "group": "Fatuimecha_ShieldAtk",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -9671,16 +9680,7 @@
    0
   ],
   "group": "DragonCollar_LaserHit",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -9697,6 +9697,24 @@
    0.12,
    0,
    0.1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0
@@ -9720,25 +9738,7 @@
    0
   ],
   "group": "Monster_Massive_MultiBullet",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
@@ -9757,6 +9757,32 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9775,33 +9801,7 @@
    1
   ],
   "group": "SkirkNew_Constellation_Attack",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -9809,6 +9809,12 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9817,13 +9823,7 @@
    1
   ],
   "group": "Oprichnik_LanceArquebus_Bullet",
-  "resetCycle": 0.2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.2
  },
  {
   "damageSequence": [
@@ -9831,6 +9831,12 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9839,13 +9845,7 @@
    1
   ],
   "group": "Oprichnik_MachineGun_Bullet1",
-  "resetCycle": 0.2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.2
  },
  {
   "damageSequence": [
@@ -9853,6 +9853,12 @@
    0.2,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -9861,13 +9867,7 @@
    1
   ],
   "group": "Oprichnik_MachineGun_Bullet2",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -9876,6 +9876,12 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -9883,16 +9889,16 @@
    1
   ],
   "group": "Oprichnik_AxeGun_Bullet",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
+  "resetCycle": 1.5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -9905,13 +9911,7 @@
    1
   ],
   "group": "Moonbeast_Ring_Ice_ShootAttack_Bullet",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -9920,6 +9920,12 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    0,
@@ -9927,16 +9933,14 @@
    0
   ],
   "group": "Mascot_Tenoyollotzin_ThrowAttack02",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -9945,11 +9949,7 @@
    0
   ],
   "group": "Monster_Sigurd_Slash",
-  "resetCycle": 0.25,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 0.25
  },
  {
   "damageSequence": [
@@ -9961,6 +9961,15 @@
    0.05,
    0.05
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -9971,19 +9980,14 @@
    1
   ],
   "group": "Monster_Sigurd_UltAttack",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -9992,11 +9996,7 @@
    0
   ],
   "group": "Gastrobot_RushAtk",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -10009,6 +10009,17 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -10022,18 +10033,7 @@
    1
   ],
   "group": "Gastrobot_ChaoticFist",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -10044,6 +10044,14 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -10053,15 +10061,7 @@
    1
   ],
   "group": "Gastrobot_WheelbarrowAtk",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -10074,6 +10074,16 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -10085,17 +10095,7 @@
    1
   ],
   "group": "Gastrobot_StageChange",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -10103,6 +10103,12 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -10111,16 +10117,16 @@
    1
   ],
   "group": "Aino_Burst_MoonHit",
-  "resetCycle": 1.8,
-  "durabilitySequence": [
+  "resetCycle": 1.8
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -10133,17 +10139,17 @@
    0
   ],
   "group": "MoonShock_Storm_Monster",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
    0.033,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
    0,
    0,
    0
@@ -10155,16 +10161,15 @@
    0
   ],
   "group": "MoonShock_Storm_Avatar",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0
@@ -10175,15 +10180,22 @@
    0
   ],
   "group": "HermitCrab_Mature_Elite_ChargeAttack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -10208,19 +10220,7 @@
    0
   ],
   "group": "Player_EnhancedExtraAttack_Wind_AdditionalAttack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -10237,6 +10237,24 @@
    0.1,
    0,
    0.1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0
@@ -10260,28 +10278,26 @@
    0
   ],
   "group": "Monster_Massive_MultiBullet_V2",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "durabilitySequence": [
    1,
    1,
    1,
@@ -10314,26 +10330,16 @@
    1
   ],
   "group": "Nefer_ExtraAttack",
-  "resetCycle": 0.3,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 0.3
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -10346,16 +10352,18 @@
    0
   ],
   "group": "Fafnir_Ground_ChargeAtk",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -10372,15 +10380,7 @@
    0
   ],
   "group": "Monster_ComboSkip",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -10388,6 +10388,12 @@
    1,
    0.5,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -10396,35 +10402,34 @@
    0.1
   ],
   "group": "HerraFrost_RangeAtk01_Bullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Durin_Burst_BlackBullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -10432,12 +10437,7 @@
    1
   ],
   "group": "Durin_EleA_BlackBullet",
-  "resetCycle": 0.3,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 0.3
  },
  {
   "damageSequence": [
@@ -10448,6 +10448,15 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -10459,19 +10468,15 @@
    1
   ],
   "group": "LittleIdol_ElementalBurst",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
+   1,
+   1,
+   1
+  ],
+  "durabilitySequence": [
    1,
    1,
    1
@@ -10482,12 +10487,7 @@
    0
   ],
   "group": "RoleCombat_SwirlIce_DotDamage",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -10495,6 +10495,12 @@
    0.5,
    0.2,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1
   ],
   "enbreakSequence": [
    1,
@@ -10503,13 +10509,7 @@
    0.1
   ],
   "group": "Monster_HerraFrost_Transform_AreaAtk",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -10528,6 +10528,10 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -10546,11 +10550,7 @@
    1
   ],
   "group": "Venti_Hexenzirkel_Constellation01",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -10564,6 +10564,18 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -10578,19 +10590,7 @@
    1
   ],
   "group": "Jahoda_Constellation_1",
-  "resetCycle": 15,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 15
  },
  {
   "damageSequence": [
@@ -10614,6 +10614,28 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -10638,29 +10660,7 @@
    1
   ],
   "group": "Jahoda_ElementBurst",
-  "resetCycle": 15,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 15
  },
  {
   "damageSequence": [
@@ -10671,6 +10671,15 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -10682,32 +10691,23 @@
    0
   ],
   "group": "Mandragora_Elite_SpecialAttack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    1
   ],
+  "durabilitySequence": [
+   1,
+   0
+  ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Durin_Burst_WhiteFire",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -10716,6 +10716,10 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -10725,46 +10729,60 @@
    0.1
   ],
   "group": "Lloigor_Sub_Laser",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
    1,
    0.25
   ],
+  "durabilitySequence": [
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Monster_Thoarder_Elder_Standard_Hildegard_CriticalArt",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "MonsterChess2_Damage_Attenuation",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -10801,8 +10819,10 @@
    0
   ],
   "group": "Lloigor_Primo_RangeAttack02",
-  "resetCycle": 3,
-  "durabilitySequence": [
+  "resetCycle": 3
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
@@ -10819,10 +10839,8 @@
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -10859,28 +10877,14 @@
    0
   ],
   "group": "Lloigor_Primo_RangeAttack03",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -10889,14 +10893,28 @@
    0
   ],
   "group": "Moonbeast_Ring_Rock_ShootAttack_Bullet",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -10933,28 +10951,14 @@
    0
   ],
   "group": "Lloigor_Sub_RushAttack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -10963,27 +10967,23 @@
    0
   ],
   "group": "Watcher_Normal_SlashAttack",
-  "resetCycle": 0.25,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 0.25
  },
  {
   "damageSequence": [
    1,
    1
   ],
+  "durabilitySequence": [
+   1,
+   0
+  ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "TDV4_Skill_RockAttack",
-  "resetCycle": 11,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 11
  },
  {
   "damageSequence": [
@@ -10994,6 +10994,14 @@
    0.5,
    0.5
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -11003,18 +11011,26 @@
    1
   ],
   "group": "Moonbeast_Wing_Wind_ShootAttack_Bullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "durabilitySequence": [
    1,
    1,
    1,
@@ -11047,23 +11063,7 @@
    1
   ],
   "group": "TDV4_Skill_SpecialSkillAttack",
-  "resetCycle": 0.3,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 0.3
  },
  {
   "damageSequence": [
@@ -11081,6 +11081,13 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11090,14 +11097,7 @@
    1
   ],
   "group": "TDV4_Reaction_Shock",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -11115,6 +11115,17 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11128,18 +11139,7 @@
    1
   ],
   "group": "TDV4_Reaction_Stream",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -11157,6 +11157,28 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11166,29 +11188,7 @@
    1
   ],
   "group": "TPS_IceGun_Glacia_Fire",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -11201,6 +11201,13 @@
    1,
    1,
    1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "durabilitySequence": [
    1,
    1,
    1,
@@ -11215,14 +11222,7 @@
    1
   ],
   "group": "TPS_IceGun_Glacia_Laser_PowerUp",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -11240,6 +11240,28 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11249,29 +11271,7 @@
    1
   ],
   "group": "TPS_ThunderGun_Temp_01",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -11289,6 +11289,28 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11298,29 +11320,7 @@
    1
   ],
   "group": "TPS_ThunderGun_Secondary_Lightning",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -11338,6 +11338,28 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11347,29 +11369,7 @@
    1
   ],
   "group": "TPS_GrenadeLauncher_Temp_01",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -11382,6 +11382,13 @@
    1,
    1,
    1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "durabilitySequence": [
    1,
    1,
    1,
@@ -11396,30 +11403,23 @@
    1
   ],
   "group": "TPS_GrenadeLauncher_Temp_02",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   1
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    0.7
   ],
+  "durabilitySequence": [
+   1,
+   1
+  ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Monster_Fungus_Amanita_Du_Udatta_Rock_Elite_ShootDecay_Bullet",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -11435,6 +11435,20 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11451,24 +11465,14 @@
    1
   ],
   "group": "Lohen_ElementalArt",
-  "resetCycle": 5,
-  "durabilitySequence": [
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0,
-   1,
-   0
-  ]
+  "resetCycle": 5
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -11477,14 +11481,17 @@
    0
   ],
   "group": "DrData_NormalAtkF_01",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -11499,17 +11506,17 @@
    0
   ],
   "group": "DrData_DataLine",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -11524,17 +11531,17 @@
    0
   ],
   "group": "DrData_DataWall",
-  "resetCycle": 1,
-  "durabilitySequence": [
+  "resetCycle": 1
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -11549,17 +11556,17 @@
    0
   ],
   "group": "DrData_DataBlock",
-  "resetCycle": 2,
-  "durabilitySequence": [
+  "resetCycle": 2
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -11574,17 +11581,17 @@
    1
   ],
   "group": "DrData_Erosion_Simulate_TheAbyssXiuhcoatl_FireBullet",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
+  "resetCycle": 0.5
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -11599,14 +11606,7 @@
    1
   ],
   "group": "DrData_Erosion_Simulate_TheAbyssXiuhcoatl_IceBullet",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -11616,6 +11616,13 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -11624,14 +11631,7 @@
    1
   ],
   "group": "DrData_Erosion_Simulate_TheAbyssXiuhcoatl_MultiBullet",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -11639,6 +11639,14 @@
    0.5,
    0.25,
    0.1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
+   1,
    0.1,
    0.1
   ],
@@ -11651,15 +11659,7 @@
    0.1
   ],
   "group": "Inu_Shihandai_RangeBlade_BladeHeart",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   1,
-   0.1,
-   0.1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -11669,6 +11669,14 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11679,15 +11687,7 @@
    0
   ],
   "group": "Monitor_BombAttack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -11695,6 +11695,12 @@
    0.5,
    0.2,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11703,16 +11709,19 @@
    0.1
   ],
   "group": "MonitorUnderling_LaserAttack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -11731,19 +11740,14 @@
    0
   ],
   "group": "Monitor_CoreEndAttack",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   1
+  ],
+  "durabilitySequence": [
    1,
    1
   ],
@@ -11752,14 +11756,14 @@
    0
   ],
   "group": "Inu_Shihandai_CycloneAtk_BladeHeart",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
+   1,
+   1
+  ],
+  "durabilitySequence": [
    1,
    1
   ],
@@ -11768,27 +11772,23 @@
    0
   ],
   "group": "Oprichnik_LanceArquebus_MultiAtk_BladeHeart",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   1
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Avatar_Marionette_MachineGun",
-  "resetCycle": 1.4,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1.4
  },
  {
   "damageSequence": [
@@ -11806,6 +11806,16 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11815,17 +11825,7 @@
    1
   ],
   "group": "TPS_Grenade_Electric",
-  "resetCycle": 1.9,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.9
  },
  {
   "damageSequence": [
@@ -11843,6 +11843,16 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11852,17 +11862,7 @@
    1
   ],
   "group": "TPS_Grenade_Ice",
-  "resetCycle": 1.9,
-  "durabilitySequence": [
-   1,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.9
  },
  {
   "damageSequence": [
@@ -11880,6 +11880,24 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11889,25 +11907,7 @@
    1
   ],
   "group": "TPS_Grenade_Fire",
-  "resetCycle": 1.9,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.9
  },
  {
   "damageSequence": [
@@ -11925,6 +11925,14 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11934,18 +11942,14 @@
    1
   ],
   "group": "TPS_Grenade_Water",
-  "resetCycle": 1.9,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1.9
  },
  {
   "damageSequence": [
+   1,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0
   ],
@@ -11954,11 +11958,7 @@
    0
   ],
   "group": "Leshy_Mature_ProjectileAtk_Bullet",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -11967,6 +11967,10 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11976,11 +11980,7 @@
    1
   ],
   "group": "Vesna_MagicSword",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -11988,6 +11988,10 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -11996,11 +12000,7 @@
    1
   ],
   "group": "Alyosha_ElementalBurst",
-  "resetCycle": 1.6,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1.6
  },
  {
   "damageSequence": [
@@ -12008,6 +12008,12 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -12016,13 +12022,7 @@
    1
   ],
   "group": "PlayerIce_ElementalArt_Icicle",
-  "resetCycle": 2.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2.5
  },
  {
   "damageSequence": [
@@ -12030,6 +12030,12 @@
    1,
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -12038,16 +12044,16 @@
    1
   ],
   "group": "Odette_ElementalArt_DuoDance",
-  "resetCycle": 3,
-  "durabilitySequence": [
+  "resetCycle": 3
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -12060,13 +12066,7 @@
    0
   ],
   "group": "Chimera_Manticore_SpecialAtk01",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -12074,18 +12074,18 @@
    0.2,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
    1
   ],
   "group": "Volkodlak_Greyhound_Berserk_Attack",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -12097,6 +12097,15 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -12107,16 +12116,7 @@
    1
   ],
   "group": "Volkodlak_Greyhound_ArrowRain",
-  "resetCycle": 2.25,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2.25
  },
  {
   "damageSequence": [
@@ -12124,37 +12124,46 @@
    0.2,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
    1
   ],
   "group": "Volkodlak_Greyhound_ArrowRain_Final",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Qiqi_ElementalArt_New",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -12173,16 +12182,7 @@
    0
   ],
   "group": "Monitor_WaterCannonAttack",
-  "resetCycle": 0.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 0.5
  },
  {
   "damageSequence": [
@@ -12190,6 +12190,12 @@
    0.5,
    0.2,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -12198,13 +12204,7 @@
    1
   ],
   "group": "AksinyaBoss_01",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
@@ -12213,6 +12213,13 @@
    0.2,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -12222,14 +12229,7 @@
    1
   ],
   "group": "AksinyaBoss_02",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -12239,6 +12239,14 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -12250,15 +12258,7 @@
    0
   ],
   "group": "Svarod_Multi_01",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -12268,6 +12268,16 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -12279,17 +12289,7 @@
    1
   ],
   "group": "Svarod_Multi_02",
-  "resetCycle": 4,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 4
  },
  {
   "damageSequence": [
@@ -12299,6 +12299,16 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -12310,17 +12320,7 @@
    1
   ],
   "group": "Svarod_Multi_03",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -12329,6 +12329,12 @@
    0.2,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -12336,16 +12342,16 @@
    1
   ],
   "group": "Svarod_Summon_01",
-  "resetCycle": 3,
-  "durabilitySequence": [
+  "resetCycle": 3
+ },
+ {
+  "damageSequence": [
    1,
    0,
    0,
    0
-  ]
- },
- {
-  "damageSequence": [
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -12358,13 +12364,7 @@
    0
   ],
   "group": "Svarod_Charge_Laser_01",
-  "resetCycle": 3,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 3
  },
  {
   "damageSequence": [
@@ -12375,6 +12375,10 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -12384,11 +12388,7 @@
    1
   ],
   "group": "Chimera_Manticore_Common",
-  "resetCycle": 1,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1
  },
  {
   "damageSequence": [
@@ -12398,6 +12398,14 @@
    0.1,
    0.1,
    0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
   ],
   "enbreakSequence": [
    1,
@@ -12408,15 +12416,7 @@
    1
   ],
   "group": "Snegurochka_Contessa_IceSword_Air",
-  "resetCycle": 6,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 6
  },
  {
   "damageSequence": [
@@ -12427,6 +12427,14 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -12436,21 +12444,25 @@
    1
   ],
   "group": "Snegurochka_Contessa_IceSword_Ground",
-  "resetCycle": 6,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
+  "resetCycle": 6
  },
  {
   "damageSequence": [
    1,
    0.6,
    0.4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
+   1,
+   1,
+   1,
    0,
    0,
    0,
@@ -12472,19 +12484,7 @@
    0
   ],
   "group": "Litolestes_Melee_02",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   1,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
@@ -12494,6 +12494,13 @@
    0.1,
    0.1
   ],
+  "durabilitySequence": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
   "enbreakSequence": [
    1,
    1,
@@ -12502,65 +12509,70 @@
    1
   ],
   "group": "Crystalian_NormalBullet",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "Avatar_Valeriy_Burst",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "TPS_Shotgun_Vepr_Fire",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
    1,
    1
+  ],
+  "durabilitySequence": [
+   1,
+   0
   ],
   "enbreakSequence": [
    1,
    1
   ],
   "group": "TPS_Shotgun_Rock_Fire",
-  "resetCycle": 1.5,
-  "durabilitySequence": [
-   1,
-   0
-  ]
+  "resetCycle": 1.5
  },
  {
   "damageSequence": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "durabilitySequence": [
    1,
    0,
    0,
@@ -12585,22 +12597,64 @@
    0
   ],
   "group": "Litolestes_Range",
-  "resetCycle": 2,
-  "durabilitySequence": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
+  "resetCycle": 2
  },
  {
   "damageSequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "enbreakSequence": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "group": "Anastasya_Descender_NormalAttack",
+  "resetCycle": 2.5
+ },
+ {
+  "damageSequence": [
+   1,
+   1
+  ],
+  "durabilitySequence": [
+   1,
+   0
+  ],
+  "enbreakSequence": [
+   1,
+   1
+  ],
+  "group": "Anastasya_Crown",
+  "resetCycle": 1.6
+ },
+ {
+  "damageSequence": [
+   1,
+   1
+  ],
+  "durabilitySequence": [
    1,
    1
   ],
@@ -12609,10 +12663,61 @@
    0
   ],
   "group": "Leshy_Disaster_Ultimate_Bullet",
-  "resetCycle": 2,
+  "resetCycle": 2
+ },
+ {
+  "damageSequence": [
+   1,
+   0.5,
+   0.1
+  ],
   "durabilitySequence": [
    1,
+   0
+  ],
+  "enbreakSequence": [
+   1,
+   0,
+   0
+  ],
+  "group": "Chimera_Starlutra_01",
+  "resetCycle": 2
+ },
+ {
+  "damageSequence": [
+   1,
+   0.2,
+   0.05
+  ],
+  "durabilitySequence": [
+   1,
+   0
+  ],
+  "enbreakSequence": [
+   1,
+   0,
+   0
+  ],
+  "group": "Chimera_Starlutra_02",
+  "resetCycle": 2
+ },
+ {
+  "damageSequence": [
+   1,
+   0.1,
+   0.1
+  ],
+  "durabilitySequence": [
+   1,
+   0,
+   0
+  ],
+  "enbreakSequence": [
+   1,
+   1,
    1
-  ]
+  ],
+  "group": "Metatron_S01_Underling02_RangeAtk",
+  "resetCycle": 1
  }
 ]

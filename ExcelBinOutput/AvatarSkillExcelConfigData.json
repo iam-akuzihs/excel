@@ -1156,6 +1156,7 @@
   "abilityName": "Avatar_Barbara_ReBorn",
   "buffIcon": "Skill_B_Barbara_01",
   "cdTime": 900,
+  "defaultLocked": true,
   "descTextMapHash": 569436568,
   "extraDescTextMapHash": 488066359,
   "id": 10076,
@@ -1173,8 +1174,7 @@
   "needMonitor": "MONITOR_OFF_STAGE",
   "needStore": true,
   "skillIcon": "Skill_E_Kate",
-  "upgradedDescTextMapHash": 386495547,
-  "defaultLocked": true
+  "upgradedDescTextMapHash": 386495547
  },
  {
   "abilityName": "Avatar_Player_Hogyoku",
@@ -2951,6 +2951,7 @@
   "abilityName": "Avatar_Qiqi_Revive",
   "buffIcon": "Skill_B_Barbara_01",
   "cdTime": 900,
+  "defaultLocked": true,
   "descTextMapHash": 2582925624,
   "extraDescTextMapHash": 2401609167,
   "id": 10355,
@@ -2968,8 +2969,7 @@
   "needMonitor": "MONITOR_ON_STAGE",
   "needStore": true,
   "skillIcon": "Skill_E_Kate",
-  "upgradedDescTextMapHash": 4042502171,
-  "defaultLocked": true
+  "upgradedDescTextMapHash": 4042502171
  },
  {
   "abilityName": "Avatar_Ganyu_PressShoot",
@@ -10230,6 +10230,7 @@
  },
  {
   "cdTime": 900,
+  "defaultLocked": true,
   "descTextMapHash": 2681168928,
   "extraDescTextMapHash": 596266487,
   "id": 11156,
@@ -10247,8 +10248,7 @@
   "needMonitor": "MONITOR_ON_STAGE",
   "needStore": true,
   "skillIcon": "Skill_E_Dahlia_01",
-  "upgradedDescTextMapHash": 943416691,
-  "defaultLocked": true
+  "upgradedDescTextMapHash": 943416691
  },
  {
   "abilityName": "Avatar_Ineffa_ExtraAttack",
@@ -10684,7 +10684,7 @@
   "skillIcon": "Skill_S_Flins_02",
   "triggerID": 4,
   "upgradedDescTextMapHash": 1909294219,
-  "LCDGDJBOOOD": true
+  "CPMKJPHBLLL": true
  },
  {
   "cdTime": 20,
@@ -10729,7 +10729,7 @@
   "skillIcon": "Skill_E_Flins_02",
   "triggerID": 9,
   "upgradedDescTextMapHash": 3127604643,
-  "LCDGDJBOOOD": true
+  "CPMKJPHBLLL": true
  },
  {
   "abilityName": "Avatar_Aino_ExtraAttack",
@@ -11025,7 +11025,7 @@
   "skillIcon": "Skill_E_Durin_01",
   "triggerID": 5,
   "upgradedDescTextMapHash": 1590912323,
-  "HICJGADDFIG": "DurinWhite"
+  "OBNPNAPJFGP": "DurinWhite"
  },
  {
   "cdSlot": 5,
@@ -11048,7 +11048,7 @@
   "skillIcon": "Skill_E_Durin_02",
   "triggerID": 7,
   "upgradedDescTextMapHash": 2979059003,
-  "HICJGADDFIG": "DurinBlack"
+  "OBNPNAPJFGP": "DurinBlack"
  },
  {
   "abilityName": "Avatar_Jahoda_PressShoot",
@@ -11527,7 +11527,7 @@
   "nameTextMapHash": 56423797,
   "triggerID": 3,
   "upgradedDescTextMapHash": 829601275,
-  "LCDGDJBOOOD": true
+  "CPMKJPHBLLL": true
  },
  {
   "descTextMapHash": 3141969944,
@@ -12492,6 +12492,121 @@
   "upgradedDescTextMapHash": 305792491
  },
  {
+  "abilityName": "Avatar_Danica_ExtraAttack",
+  "descTextMapHash": 2872544272,
+  "extraDescTextMapHash": 861726207,
+  "id": 11471,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR5H6HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 1441102205,
+  "proudSkillGroupId": 14731,
+  "skillIcon": "Skill_A_04",
+  "upgradedDescTextMapHash": 654270891
+ },
+ {
+  "cdTime": 18,
+  "descTextMapHash": 2705002896,
+  "extraDescTextMapHash": 2493968831,
+  "id": 11472,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR8H6HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 3429938205,
+  "proudSkillGroupId": 14732,
+  "skillIcon": "Skill_S_Danica_01",
+  "triggerID": 2,
+  "upgradedDescTextMapHash": 1637933387
+ },
+ {
+  "descTextMapHash": 1697332280,
+  "extraDescTextMapHash": 789527599,
+  "id": 11473,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR10H6HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 4190018597,
+  "skillIcon": "Skill_S_Danica_02",
+  "triggerID": 3,
+  "upgradedDescTextMapHash": 3743222155
+ },
+ {
+  "abilityName": "Avatar_Danica_AnchorAttack_ButtonHold",
+  "descTextMapHash": 3855404272,
+  "extraDescTextMapHash": 188842455,
+  "id": 11474,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleR8H5_Real",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 1830433877,
+  "skillIcon": "Skill_S_Danica_03",
+  "upgradedDescTextMapHash": 1459833027
+ },
+ {
+  "cdSlot": 5,
+  "cdTime": 18,
+  "costElemType": "Electric",
+  "costElemVal": 60,
+  "descTextMapHash": 183536056,
+  "extraDescTextMapHash": 3446523215,
+  "id": 11475,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR15H10HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 2463881709,
+  "proudSkillGroupId": 14739,
+  "skillIcon": "Skill_E_Danica_01",
+  "triggerID": 5,
+  "upgradedDescTextMapHash": 2445645219
+ },
+ {
+  "abilityName": "Avatar_Danica_Show",
+  "descTextMapHash": 2230839544,
+  "extraDescTextMapHash": 160657679,
+  "id": 11476,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR15H10HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 1806096805,
+  "upgradedDescTextMapHash": 894878779
+ },
+ {
   "abilityName": "Avatar_Alyosha_ExtraAttack",
   "descTextMapHash": 1529664640,
   "extraDescTextMapHash": 2991211911,
@@ -12551,6 +12666,181 @@
   "skillIcon": "Skill_E_Alyosha_01",
   "triggerID": 5,
   "upgradedDescTextMapHash": 3295941899
+ },
+ {
+  "abilityName": "Avatar_Anastasya_PressShoot",
+  "descTextMapHash": 3138815160,
+  "extraDescTextMapHash": 3300849839,
+  "id": 11491,
+  "isAttackCameraLock": true,
+  "isRanged": true,
+  "lockShape": "CircleLockEnemyR15H10HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 1568818573,
+  "proudSkillGroupId": 14931,
+  "skillIcon": "Skill_A_02",
+  "upgradedDescTextMapHash": 1429306859
+ },
+ {
+  "cdTime": 15,
+  "descTextMapHash": 337269760,
+  "extraDescTextMapHash": 3242151039,
+  "id": 11492,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR15H10HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 2332780669,
+  "proudSkillGroupId": 14932,
+  "skillIcon": "Skill_S_Anastasya_01",
+  "triggerID": 2,
+  "upgradedDescTextMapHash": 3598041419
+ },
+ {
+  "abilityName": "Avatar_Anastasya_AimPressShoot",
+  "descTextMapHash": 2577799304,
+  "extraDescTextMapHash": 212656471,
+  "id": 11493,
+  "isAttackCameraLock": true,
+  "isRanged": true,
+  "lockShape": "CircleLockEnemyR15H10HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 2334561749,
+  "skillIcon": "Skill_A_02",
+  "upgradedDescTextMapHash": 705182011
+ },
+ {
+  "abilityName": "Avatar_Anastasya_Descender_Attack",
+  "descTextMapHash": 3699135688,
+  "extraDescTextMapHash": 2391324719,
+  "id": 11494,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR10H6HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 3467087125,
+  "skillIcon": "Skill_S_Anastasya_02",
+  "upgradedDescTextMapHash": 3250304443
+ },
+ {
+  "cdTime": 18,
+  "costElemType": "Ice",
+  "costElemVal": 50,
+  "descTextMapHash": 4004894784,
+  "extraDescTextMapHash": 3524030847,
+  "id": 11495,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR15H10HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 3028340901,
+  "proudSkillGroupId": 14939,
+  "skillIcon": "Skill_E_Anastasya_01",
+  "triggerID": 5,
+  "upgradedDescTextMapHash": 2724154683
+ },
+ {
+  "cdSlot": 5,
+  "cdTime": 18,
+  "costElemType": "Ice",
+  "costElemVal": 50,
+  "descTextMapHash": 951110728,
+  "extraDescTextMapHash": 1911544935,
+  "id": 11496,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR15H10HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 1107907717,
+  "skillIcon": "Skill_E_Anastasya_02",
+  "triggerID": 7,
+  "upgradedDescTextMapHash": 3689706579
+ },
+ {
+  "abilityName": "Avatar_Anastasya_Breaking_Mercy",
+  "descTextMapHash": 291042592,
+  "extraDescTextMapHash": 830200239,
+  "id": 11497,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR15H10HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 2564517045,
+  "skillIcon": "Skill_E_Anastasya_01",
+  "upgradedDescTextMapHash": 1710831923
+ },
+ {
+  "abilityName": "Avatar_Anastasya_Breaking_Descender",
+  "descTextMapHash": 2179862656,
+  "extraDescTextMapHash": 2090665207,
+  "id": 11498,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR15H10HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 962308293,
+  "skillIcon": "Skill_S_Anastasya_04",
+  "upgradedDescTextMapHash": 2807219339
+ },
+ {
+  "abilityName": "Avatar_Anastasya_ElementalArt_ExitButton",
+  "descTextMapHash": 368007480,
+  "extraDescTextMapHash": 963598351,
+  "id": 11499,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR15H10HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 4060775685,
+  "skillIcon": "Skill_S_Anastasya_03",
+  "upgradedDescTextMapHash": 346229811
  },
  {
   "abilityName": "Avatar_Odette_ExtraAttack",
@@ -12807,7 +13097,7 @@
   "nameTextMapHash": 230745501,
   "skillIcon": "Skill_TPS_Shoot_E_Grenade",
   "upgradedDescTextMapHash": 2859604419,
-  "LCDGDJBOOOD": true
+  "CPMKJPHBLLL": true
  },
  {
   "abilityName": "Avatar_TPS_GrenadeLauncher_PressShoot",
@@ -14966,8 +15256,8 @@
   "skillIcon": "Skill_Music",
   "shareCDID": 20064,
   "upgradedDescTextMapHash": 2997816771,
-  "__unk_Q1459685539": true,
-  "__unk_Q4293014668": true
+  "__unk_Q4293014668": true,
+  "__unk_Q1459685539": true
  },
  {
   "abilityName": "LineType_2_Avatar_Cancel",
@@ -15933,7 +16223,7 @@
   "nameTextMapHash": 702484893,
   "skillIcon": "Btn_V6Boss_SkillCombo",
   "upgradedDescTextMapHash": 804308403,
-  "HICJGADDFIG": "SkillCombo_BossRushV6"
+  "OBNPNAPJFGP": "SkillCombo_BossRushV6"
  },
  {
   "abilityName": "Quest_V6BossRush_SkillCombo_Wander",
@@ -15956,7 +16246,7 @@
   "nameTextMapHash": 2218230197,
   "skillIcon": "Btn_V6Boss_SkillCombo",
   "upgradedDescTextMapHash": 3130288163,
-  "HICJGADDFIG": "SkillCombo_BossRushV6"
+  "OBNPNAPJFGP": "SkillCombo_BossRushV6"
  },
  {
   "abilityName": "ActivityAbility_HideSeek_Seeker_Execution_V2",
@@ -20001,6 +20291,26 @@
   "upgradedDescTextMapHash": 3614565491
  },
  {
+  "abilityName": "AvatarAbility_Myqp_TriggerBullet_Serve",
+  "cdTime": 3,
+  "descTextMapHash": 945722504,
+  "extraDescTextMapHash": 2213257327,
+  "id": 20695,
+  "ignoreCDMinusRatio": true,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR10",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 3903077829,
+  "skillIcon": "Skill_Chessman_Throw_Icon",
+  "upgradedDescTextMapHash": 1331064235
+ },
+ {
   "abilityName": "Avatar_TPS_Shotgun_02_PressShoot",
   "descTextMapHash": 1717115256,
   "dragType": "DRAG_ROTATE_CAMERA",
@@ -20120,6 +20430,7 @@
   "abilityName": "DynamicAbility_SpotLight_AvatarAbility_Exit",
   "descTextMapHash": 3340849288,
   "extraDescTextMapHash": 466820447,
+  "forceCanDoSkill": true,
   "id": 20713,
   "ignoreCDMinusRatio": true,
   "isAttackCameraLock": true,
@@ -23103,6 +23414,24 @@
   "upgradedDescTextMapHash": 3355656563
  },
  {
+  "descTextMapHash": 2447528088,
+  "extraDescTextMapHash": 1186029639,
+  "id": 5147010,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR5H6HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 2058726701,
+  "skillIcon": "Skill_A_04",
+  "triggerID": 30,
+  "upgradedDescTextMapHash": 277434619
+ },
+ {
   "descTextMapHash": 1377372448,
   "extraDescTextMapHash": 2627700751,
   "id": 5148010,
@@ -23119,6 +23448,24 @@
   "skillIcon": "Skill_A_03",
   "triggerID": 30,
   "upgradedDescTextMapHash": 2469484635
+ },
+ {
+  "descTextMapHash": 4057395488,
+  "extraDescTextMapHash": 1956815047,
+  "id": 5149010,
+  "isAttackCameraLock": true,
+  "lockShape": "CircleLockEnemyR5H6HC",
+  "lockWeightParams": [
+   1,
+   1,
+   0.3,
+   0
+  ],
+  "maxChargeNum": 1,
+  "nameTextMapHash": 4090389965,
+  "skillIcon": "Skill_A_02",
+  "triggerID": 30,
+  "upgradedDescTextMapHash": 216836499
  },
  {
   "descTextMapHash": 649139400,
@@ -23155,7 +23502,7 @@
   ],
   "maxChargeNum": 1,
   "nameTextMapHash": 1972143149,
-  "skillIcon": "Skill_S_Mitya_01",
+  "skillIcon": "Skill_TPS_Shoot_A_SniperRifle",
   "upgradedDescTextMapHash": 3900488739
  },
  {
@@ -23197,7 +23544,7 @@
  },
  {
   "abilityName": "Avatar_TPS_SniperRifle_Switch_FireMode",
-  "cdTime": 20,
+  "cdTime": 30,
   "costElemType": "Ice",
   "descTextMapHash": 670687312,
   "dragType": "DRAG_ROTATE_CAMERA",
@@ -23214,7 +23561,7 @@
   ],
   "maxChargeNum": 1,
   "nameTextMapHash": 3600493613,
-  "skillIcon": "Skill_S_Odette_02",
+  "skillIcon": "Skill_TPS_Shoot_E_SniperRifle_LockTarget",
   "upgradedDescTextMapHash": 1379624259
  }
 ]

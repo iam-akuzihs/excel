@@ -226,7 +226,7 @@
    56
   ],
   "talentStarName": "Talent_PlayerBoy_Fire",
-  "JMAAKJANEMD": 11000056,
+  "CDAJGMDGNHH": 11000056,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 551,
@@ -280,7 +280,7 @@
    66
   ],
   "talentStarName": "Talent_PlayerBoy_Water",
-  "JMAAKJANEMD": 11000055,
+  "CDAJGMDGNHH": 11000055,
   "arkheType": "Ousia",
   "specialProudSkillOpens": [
    {
@@ -338,7 +338,7 @@
    76
   ],
   "talentStarName": "Talent_PlayerBoy_Wind",
-  "JMAAKJANEMD": 11000051,
+  "CDAJGMDGNHH": 11000051,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 751,
@@ -394,7 +394,7 @@
    86
   ],
   "talentStarName": "Talent_PlayerBoy_Ice",
-  "JMAAKJANEMD": 11000057,
+  "CDAJGMDGNHH": 11000057,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 851,
@@ -450,7 +450,7 @@
    96
   ],
   "talentStarName": "Talent_PlayerBoy_Rock",
-  "JMAAKJANEMD": 11000052,
+  "CDAJGMDGNHH": 11000052,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 951,
@@ -504,7 +504,7 @@
    106
   ],
   "talentStarName": "Talent_PlayerBoy_Electric",
-  "JMAAKJANEMD": 11000053,
+  "CDAJGMDGNHH": 11000053,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 1051,
@@ -558,7 +558,7 @@
    116
   ],
   "talentStarName": "Talent_PlayerBoy_Grass",
-  "JMAAKJANEMD": 11000054,
+  "CDAJGMDGNHH": 11000054,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 1151,
@@ -704,7 +704,7 @@
    56
   ],
   "talentStarName": "Talent_PlayerGirl_Fire",
-  "JMAAKJANEMD": 11000076,
+  "CDAJGMDGNHH": 11000076,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 551,
@@ -758,7 +758,7 @@
    66
   ],
   "talentStarName": "Talent_PlayerGirl_Water",
-  "JMAAKJANEMD": 11000075,
+  "CDAJGMDGNHH": 11000075,
   "arkheType": "Ousia",
   "specialProudSkillOpens": [
    {
@@ -816,7 +816,7 @@
    76
   ],
   "talentStarName": "Talent_PlayerGirl_Wind",
-  "JMAAKJANEMD": 11000071,
+  "CDAJGMDGNHH": 11000071,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 751,
@@ -872,7 +872,7 @@
    86
   ],
   "talentStarName": "Talent_PlayerGirl_Ice",
-  "JMAAKJANEMD": 11000077,
+  "CDAJGMDGNHH": 11000077,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 851,
@@ -928,7 +928,7 @@
    96
   ],
   "talentStarName": "Talent_PlayerGirl_Rock",
-  "JMAAKJANEMD": 11000072,
+  "CDAJGMDGNHH": 11000072,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 951,
@@ -982,7 +982,7 @@
    106
   ],
   "talentStarName": "Talent_PlayerGirl_Electric",
-  "JMAAKJANEMD": 11000073,
+  "CDAJGMDGNHH": 11000073,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 1051,
@@ -1036,7 +1036,7 @@
    116
   ],
   "talentStarName": "Talent_PlayerGirl_Grass",
-  "JMAAKJANEMD": 11000074,
+  "CDAJGMDGNHH": 11000074,
   "specialProudSkillOpens": [
    {
     "proudSkillGroupId": 1151,
@@ -7765,6 +7765,57 @@
   ]
  },
  {
+  "energySkill": 11475,
+  "extraAbilities": [
+   "",
+   "",
+   ""
+  ],
+  "id": 14701,
+  "inherentProudSkillOpens": [
+   {
+    "needAvatarPromoteLevel": 1,
+    "proudSkillGroupId": 14721
+   },
+   {
+    "needAvatarPromoteLevel": 4,
+    "proudSkillGroupId": 14722
+   },
+   {
+    "proudSkillGroupId": 14723
+   },
+   {},
+   {
+    "proudSkillGroupId": 14725
+   }
+  ],
+  "skills": [
+   11471,
+   11472,
+   0,
+   0
+  ],
+  "subSkills": [
+   11473,
+   11474,
+   5147010,
+   11476
+  ],
+  "talents": [
+   1471,
+   1472,
+   1473,
+   1474,
+   1475,
+   1476
+  ],
+  "talentStarName": "Talent_Danica",
+  "specialProudSkillOpens": [
+   {},
+   {}
+  ]
+ },
+ {
   "energySkill": 11485,
   "extraAbilities": [
    "",
@@ -7808,6 +7859,61 @@
    1486
   ],
   "talentStarName": "Talent_Alyosha",
+  "specialProudSkillOpens": [
+   {},
+   {}
+  ]
+ },
+ {
+  "attackModeSkill": 20000,
+  "energySkill": 11495,
+  "extraAbilities": [
+   "",
+   "",
+   ""
+  ],
+  "id": 14901,
+  "inherentProudSkillOpens": [
+   {
+    "needAvatarPromoteLevel": 1,
+    "proudSkillGroupId": 14921
+   },
+   {
+    "needAvatarPromoteLevel": 4,
+    "proudSkillGroupId": 14922
+   },
+   {
+    "proudSkillGroupId": 14923
+   },
+   {},
+   {
+    "proudSkillGroupId": 14925
+   }
+  ],
+  "skills": [
+   11491,
+   11492,
+   0,
+   0
+  ],
+  "subSkills": [
+   11493,
+   11494,
+   11496,
+   11497,
+   11498,
+   11499,
+   5149010
+  ],
+  "talents": [
+   1491,
+   1492,
+   1493,
+   1494,
+   1495,
+   1496
+  ],
+  "talentStarName": "Talent_Anastasya",
   "specialProudSkillOpens": [
    {},
    {}

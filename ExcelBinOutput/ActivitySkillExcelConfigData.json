@@ -626,8 +626,8 @@
   "skillTarget": "AST_VEHICLE",
   "unableTextTextMapHash": 1009189618,
   "vfxIndex": 2,
-  "LGHJACODDAH": true,
-  "OAKOKGEHCCK": true
+  "PBJIAJENOLJ": true,
+  "PDOBJFIDELH": true
  },
  {
   "abilityName": "TeamAbility_Fd_PortableCell",
@@ -1263,7 +1263,7 @@
   "unableTextTextMapHash": 3059300058,
   "vfxIndex": 6,
   "shareCDID": 20092,
-  "FHECGCOJDBM": true
+  "MBOOCAPPGHI": true
  },
  {
   "cdTime": 1,
@@ -1632,7 +1632,7 @@
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 89961178,
   "vfxIndex": 6,
-  "FHECGCOJDBM": true
+  "MBOOCAPPGHI": true
  },
  {
   "abilityName": "DynamicAbility_MagLev_Avatar_T",
@@ -1675,7 +1675,7 @@
   "unableTextTextMapHash": 2547373050,
   "vfxIndex": 6,
   "shareCDID": 20080,
-  "FHECGCOJDBM": true
+  "MBOOCAPPGHI": true
  },
  {
   "abilityName": "ActivityAbility_LanternRite_DyingBreath_T",
@@ -1856,7 +1856,7 @@
   "skillIcon": "Skill_C_Party_06",
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 2823971762,
-  "FHECGCOJDBM": true
+  "MBOOCAPPGHI": true
  },
  {
   "abilityName": "6_3_MagnetThrowSkill_Avatar_Get",
@@ -2447,7 +2447,7 @@
   "unableTextTextMapHash": 743739226,
   "vfxIndex": 6,
   "shareCDID": 20092,
-  "FHECGCOJDBM": true
+  "MBOOCAPPGHI": true
  },
  {
   "abilityName": "TeamAbility_Activity_V6_1_Human_Dragon_Puzzle",
@@ -2654,8 +2654,8 @@
   "skillIcon": "Skill_C_NatlanDragonParty_01",
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 3309349786,
-  "LGHJACODDAH": true,
-  "OAKOKGEHCCK": true
+  "PBJIAJENOLJ": true,
+  "PDOBJFIDELH": true
  },
  {
   "abilityName": "DynamicAbility_NatlanDragonParty_MissilePlus_T",
@@ -2669,8 +2669,8 @@
   "skillIcon": "Skill_C_NatlanDragonParty_01",
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 4245856914,
-  "LGHJACODDAH": true,
-  "OAKOKGEHCCK": true
+  "PBJIAJENOLJ": true,
+  "PDOBJFIDELH": true
  },
  {
   "abilityName": "6_5_MagicStone_Deliver_Team",
@@ -2849,7 +2849,7 @@
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 2790684442,
   "vfxIndex": 12,
-  "LGHJACODDAH": true
+  "PDOBJFIDELH": true
  },
  {
   "abilityName": "DynamicAbility_FirmamentBookDoor_T",
@@ -2879,7 +2879,7 @@
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 1912553226,
   "vfxIndex": 5,
-  "OAKOKGEHCCK": true
+  "PBJIAJENOLJ": true
  },
  {
   "abilityName": "DynamicAbility_MirrorAbility_V7_2",
@@ -3073,7 +3073,6 @@
  },
  {
   "abilityName": "V7_2_DynamicAbility_Thunderbird_BossBattle_T",
-  "cdTime": 6,
   "channelTextTextMapHash": 2545912782,
   "energyMax": 1,
   "globalValueKey": "GV_Thunderbird_BossBattle_Charge",
@@ -3110,7 +3109,7 @@
   "skillIcon": "Skill_C_TeyvatDispatch_01",
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 1158838802,
-  "OAKOKGEHCCK": true
+  "PBJIAJENOLJ": true
  },
  {
   "abilityName": "ActivityAbility_V7_2_TeyvatDispatch_Inazuma_T",
@@ -3125,7 +3124,7 @@
   "skillIcon": "Skill_C_TeyvatDispatch_02",
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 470809298,
-  "OAKOKGEHCCK": true
+  "PBJIAJENOLJ": true
  },
  {
   "abilityName": "ActivityAbility_V7_2_TeyvatDispatch_Sumeru_T",
@@ -3140,7 +3139,7 @@
   "skillIcon": "Skill_C_TeyvatDispatch_03",
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 2285637210,
-  "OAKOKGEHCCK": true
+  "PBJIAJENOLJ": true
  },
  {
   "abilityName": "ActivityAbility_V7_2_TeyvatDispatch_Natlan_T",
@@ -3155,7 +3154,7 @@
   "skillIcon": "Skill_C_TeyvatDispatch_04",
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 3690606250,
-  "OAKOKGEHCCK": true
+  "PBJIAJENOLJ": true
  },
  {
   "abilityName": "V7_2_DynamicAbility_MachinaSuprema_GlassPazzleSlot_T",
@@ -3171,6 +3170,19 @@
   "vfxIndex": 5
  },
  {
+  "abilityName": "LevelAbility_Tartaglia_Harbinger_V7_3_TSkill",
+  "channelTextTextMapHash": 2501556038,
+  "energyMax": 100,
+  "energyMin": 100,
+  "globalValueKey": "GV_Tartaglia_Harbinger_V7_3_TSkill_Charge",
+  "id": 20239,
+  "interruptTextTextMapHash": 1013407643,
+  "skillEffectHightLight": true,
+  "skillIcon": "Skill_C_SCRQBattle",
+  "unableTextTextMapHash": 3606287234,
+  "PBJIAJENOLJ": true
+ },
+ {
   "abilityName": "V7_2_DynamicAbility_Thunderbird_BossBattle_T",
   "cdTime": 5,
   "channelTextTextMapHash": 936454990,
@@ -3182,5 +3194,19 @@
   "skillTarget": "AST_TEAM",
   "unableTextTextMapHash": 2385709778,
   "vfxIndex": 10
+ },
+ {
+  "abilityName": "Monster_Metatron_03_AvatarShield",
+  "cdTime": 1,
+  "channelTextTextMapHash": 777856798,
+  "energyMax": 100,
+  "energyMin": 100,
+  "globalValueKey": "MONSTER_METATRON_S03_AVATARSHIELD_CHARGE",
+  "id": 20250,
+  "interruptTextTextMapHash": 3019728739,
+  "skillIcon": "Skill_C_MetatronQuest",
+  "skillTarget": "AST_TEAM",
+  "unableTextTextMapHash": 489385634,
+  "vfxIndex": 5
  }
 ]
