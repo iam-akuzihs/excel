@@ -1,0 +1,53 @@
+[
+ {
+  "actionType": "OpenInfoPage",
+  "id": 1,
+  "triggerType": "Loading",
+  "EFLEDANFIKP": 2.0,
+  "GOPOHMJHEKC": "SGV_EnergyCaster_QRCode"
+ },
+ {
+  "actionType": "ChangeCamera",
+  "id": 2,
+  "triggerType": "Loading",
+  "EFLEDANFIKP": 2.0,
+  "GOPOHMJHEKC": "SGV_EnergyCaster_Camera"
+ },
+ {
+  "abilityName": "SceneObj_Area_Fd_Property_Ani_Prop_EnergyCaster_Operator_01_CameraAim_Ability",
+  "actionType": "TriggerAbility",
+  "id": 3,
+  "triggerType": "Loading",
+  "EFLEDANFIKP": 2.0,
+  "GOPOHMJHEKC": "SGV_EnergyCaster_Camera"
+ },
+ {
+  "abilityName": "SceneObj_Area_Fd_Property_Ani_Prop_EnergyCaster_Operator_01_CellClick_Ability",
+  "actionType": "TriggerAbility",
+  "id": 4,
+  "triggerType": "Clicking",
+  "GOPOHMJHEKC": "SGV_EnergyCaster_Cell"
+ },
+ {
+  "abilityName": "SceneObj_Area_Fd_Property_Ani_Prop_EnergyCaster_Operator_01_CellAim_Ability",
+  "actionType": "TriggerAbility",
+  "id": 5,
+  "triggerType": "Aiming",
+  "GOPOHMJHEKC": "SGV_EnergyCaster_Cell"
+ },
+ {
+  "abilityName": "SceneObj_Area_Fd_Property_Ani_Prop_EnergyCaster_Operator_01_CellExit_Ability",
+  "actionType": "TriggerAbility",
+  "id": 6,
+  "triggerType": "Exit",
+  "GOPOHMJHEKC": "SGV_EnergyCaster_Cell"
+ },
+ {
+  "abilityName": "SceneObj_Area_Fd_Property_Ani_Prop_EnergyCaster_Operator_01_QRCode_Ability",
+  "actionType": "TriggerAbility",
+  "id": 7,
+  "triggerType": "Loading",
+  "EFLEDANFIKP": 2.0,
+  "GOPOHMJHEKC": "SGV_EnergyCaster_QRCode"
+ }
+]

@@ -1,0 +1,108 @@
+[
+ {
+  "id": 1,
+  "DFEMDKMKINI": 0.5,
+  "NNOOMDCDLME": 2.5,
+  "LAEBLMBEGKH": 10.0,
+  "IANGBKJGDJM": [
+   {
+    "AIBNKLMGEAO": "MATERIAL_NOTICE_ADD_HP"
+   },
+   {
+    "AIBNKLMGEAO": "MATERIAL_EXCHANGE"
+   },
+   {
+    "AIBNKLMGEAO": "MATERIAL_WOOD"
+   }
+  ],
+  "MNAGLCEFJJA": [
+   90000,
+   90000,
+   320,
+   321,
+   330,
+   330
+  ]
+ },
+ {
+  "id": 2,
+  "type": "Mid",
+  "DFEMDKMKINI": 1.2,
+  "NNOOMDCDLME": 1.2,
+  "LAEBLMBEGKH": 15.0,
+  "IANGBKJGDJM": [
+   {
+    "AIBNKLMGEAO": "MATERIAL_EXCHANGE"
+   },
+   {
+    "AIBNKLMGEAO": "MATERIAL_EXCHANGE"
+   },
+   {}
+  ],
+  "MNAGLCEFJJA": [
+   311,
+   317,
+   301,
+   301
+  ]
+ },
+ {
+  "id": 3,
+  "type": "Hi",
+  "NNOOMDCDLME": 1.0,
+  "DFEMDKMKINI": 1.2,
+  "LAEBLMBEGKH": 15.0,
+  "IANGBKJGDJM": [
+   {
+    "AIBNKLMGEAO": "MATERIAL_EXCHANGE"
+   },
+   {
+    "AIBNKLMGEAO": "MATERIAL_CONSUME"
+   },
+   {}
+  ],
+  "MNAGLCEFJJA": [
+   341,
+   341,
+   430001,
+   430001
+  ]
+ },
+ {
+  "id": 4,
+  "type": "Top",
+  "NNOOMDCDLME": 1.0,
+  "NOEEEFHHAHC": 1.0,
+  "DFEMDKMKINI": 5.0,
+  "LAEBLMBEGKH": 120.0,
+  "IANGBKJGDJM": [
+   {
+    "AIBNKLMGEAO": "MATERIAL_ELEM_CRYSTAL"
+   },
+   {},
+   {}
+  ],
+  "MNAGLCEFJJA": [
+   420001,
+   420021
+  ]
+ },
+ {
+  "id": 5,
+  "type": "Drop",
+  "DFEMDKMKINI": 1.0,
+  "NNOOMDCDLME": 3.0,
+  "LAEBLMBEGKH": 15.0,
+  "IANGBKJGDJM": [
+   {
+    "AIBNKLMGEAO": "MATERIAL_AVATAR_MATERIAL"
+   },
+   {},
+   {}
+  ],
+  "MNAGLCEFJJA": [
+   10101,
+   10199
+  ]
+ }
+]

@@ -1,0 +1,1441 @@
+[
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 1,
+  "DLLBIGJFEIG": 1055778476,
+  "JIIBELAIAPP": 1664212610,
+  "NAFKEJACJGP": 2495870613,
+  "JCJLFNODJNG": 2908435238,
+  "IHHJNALBNKL": 3953518372,
+  "ENPAIKGELJI": [
+   {
+    "buffId": 8,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "7",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_COUNT_GT"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_NO_BIG_SUCCESS_EFFECT"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 99,
+  "LOONFBHKLPL": 2,
+  "JIIBELAIAPP": 581459682,
+  "IHHJNALBNKL": 805495412,
+  "DLLBIGJFEIG": 1620029020,
+  "JCJLFNODJNG": 2322248318,
+  "NAFKEJACJGP": 3173386061,
+  "PGCCDIBCLDN": true,
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     20
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/NPCIcon/UI_NPC_Snezhnaya_Golovin_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 3,
+  "IHHJNALBNKL": 30541676,
+  "JIIBELAIAPP": 1362388970,
+  "DLLBIGJFEIG": 1485758300,
+  "JCJLFNODJNG": 1638795910,
+  "NAFKEJACJGP": 3434182309,
+  "ENPAIKGELJI": [
+   {
+    "buffId": 1,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "1",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 4,
+  "NAFKEJACJGP": 435149509,
+  "JIIBELAIAPP": 870875074,
+  "DLLBIGJFEIG": 1626283556,
+  "IHHJNALBNKL": 1826116540,
+  "JCJLFNODJNG": 3978452926,
+  "ENPAIKGELJI": [
+   {
+    "buffId": 2,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "2",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 5,
+  "JIIBELAIAPP": 1275224650,
+  "NAFKEJACJGP": 1350381365,
+  "JCJLFNODJNG": 1893787558,
+  "IHHJNALBNKL": 2468353916,
+  "DLLBIGJFEIG": 3466644124,
+  "ENPAIKGELJI": [
+   {
+    "buffId": 3,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "3",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 6,
+  "DLLBIGJFEIG": 217415212,
+  "JIIBELAIAPP": 1246946866,
+  "NAFKEJACJGP": 2736870213,
+  "IHHJNALBNKL": 3982871476,
+  "JCJLFNODJNG": 4144087798,
+  "ENPAIKGELJI": [
+   {
+    "buffId": 10,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "7",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_COUNT_GT"
+   },
+   {
+    "param": [
+     "40",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_WHITE_ATTR_LT"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_NO_BIG_SUCCESS_EFFECT"
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 7,
+  "IHHJNALBNKL": 171699188,
+  "NAFKEJACJGP": 248634149,
+  "DLLBIGJFEIG": 2799203892,
+  "JCJLFNODJNG": 4040029958,
+  "JIIBELAIAPP": 4097993562,
+  "ENPAIKGELJI": [
+   {
+    "buffId": 9,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "3",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_NO_BIG_SUCCESS_EFFECT"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "isSelf": true,
+  "priority": 99,
+  "LOONFBHKLPL": 8,
+  "NAFKEJACJGP": 629526389,
+  "JCJLFNODJNG": 692125270,
+  "IHHJNALBNKL": 1239732964,
+  "JIIBELAIAPP": 1578315714,
+  "DLLBIGJFEIG": 4176958004,
+  "PGCCDIBCLDN": true,
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     3,
+     0,
+     10
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "1",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Paimon_Circle",
+  "priority": 99,
+  "LOONFBHKLPL": 9,
+  "JIIBELAIAPP": 582427138,
+  "IHHJNALBNKL": 1161239484,
+  "DLLBIGJFEIG": 1170391652,
+  "NAFKEJACJGP": 3141426829,
+  "JCJLFNODJNG": 3151126278,
+  "PGCCDIBCLDN": true,
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     3,
+     10
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "2",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Paimon_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 10,
+  "JCJLFNODJNG": 142119438,
+  "JIIBELAIAPP": 2075072258,
+  "DLLBIGJFEIG": 3653426060,
+  "NAFKEJACJGP": 3701362533,
+  "IHHJNALBNKL": 3855085484,
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     20
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "1",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Alyosha_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 11,
+  "JCJLFNODJNG": 69331622,
+  "DLLBIGJFEIG": 289179220,
+  "IHHJNALBNKL": 314408476,
+  "JIIBELAIAPP": 801791490,
+  "NAFKEJACJGP": 2399875709,
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     20
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "2",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Vesna_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 12,
+  "JIIBELAIAPP": 921623202,
+  "IHHJNALBNKL": 1535024772,
+  "NAFKEJACJGP": 1769449053,
+  "JCJLFNODJNG": 1785376686,
+  "DLLBIGJFEIG": 1967295156,
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     20
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "4",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/NPCIcon/UI_NPC_Snezhnaya_Buturlina_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 13,
+  "NAFKEJACJGP": 217762477,
+  "IHHJNALBNKL": 1375391444,
+  "JCJLFNODJNG": 1869254182,
+  "JIIBELAIAPP": 2595163970,
+  "DLLBIGJFEIG": 3131101924,
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     -10
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "4",
+     "1"
+    ],
+    "type": "QUEST_SCHEDULE_COND_SCHEDULE_COUNT_GT"
+   },
+   {
+    "param": [
+     "4",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/NPCIcon/UI_NPC_Snezhnaya_Tsoslina_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 14,
+  "JCJLFNODJNG": 305875782,
+  "JIIBELAIAPP": 1052740138,
+  "NAFKEJACJGP": 2335962677,
+  "IHHJNALBNKL": 3502517932,
+  "DLLBIGJFEIG": 4247806620,
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     -10
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "2",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_COUNT_GT"
+   },
+   {
+    "param": [
+     "1",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_NO_BIG_SUCCESS_EFFECT"
+   }
+  ]
+ },
+ {
+  "eventType": "SimpleEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 15,
+  "DLLBIGJFEIG": 45545268,
+  "JCJLFNODJNG": 209462006,
+  "NAFKEJACJGP": 2193382397,
+  "JIIBELAIAPP": 3946304010,
+  "IHHJNALBNKL": 4121178956,
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     -10
+    ]
+   },
+   {},
+   {}
+  ],
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "2",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_COUNT_GT"
+   },
+   {
+    "param": [
+     "2",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_NO_BIG_SUCCESS_EFFECT"
+   }
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 16,
+  "IHHJNALBNKL": 237487668,
+  "NAFKEJACJGP": 1097936805,
+  "DLLBIGJFEIG": 2361167612,
+  "JIIBELAIAPP": 2863291010,
+  "JCJLFNODJNG": 2977340102,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "1",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_COUNT_GT"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_NO_BIG_SUCCESS_EFFECT"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "buffId": 12,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     30,
+     2
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/NPCIcon/UI_NPC_Quest_SunnyElegant_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 17,
+  "IHHJNALBNKL": 222212932,
+  "DLLBIGJFEIG": 338991876,
+  "JCJLFNODJNG": 1387164502,
+  "JIIBELAIAPP": 2184044474,
+  "NAFKEJACJGP": 4168426077,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "1",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     -2,
+     5,
+     0,
+     5
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     5,
+     -2,
+     0,
+     6
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/NPCIcon/UI_NPC_Snezhnaya_Yevlena_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 18,
+  "IHHJNALBNKL": 330992316,
+  "DLLBIGJFEIG": 419613620,
+  "JCJLFNODJNG": 611736214,
+  "NAFKEJACJGP": 1311634405,
+  "JIIBELAIAPP": 2179509122,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "1",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     5,
+     0,
+     7
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     5,
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     -10,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/NPCIcon/UI_NPC_Snezhnaya_Tolstaya_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 19,
+  "NAFKEJACJGP": 642628157,
+  "IHHJNALBNKL": 702337796,
+  "JIIBELAIAPP": 2915615698,
+  "DLLBIGJFEIG": 3537358572,
+  "JCJLFNODJNG": 4006157054,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "1",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     5,
+     -10,
+     18
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     -2,
+     5,
+     0,
+     19
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 20,
+  "NAFKEJACJGP": 573815421,
+  "JIIBELAIAPP": 1112828826,
+  "IHHJNALBNKL": 2528432676,
+  "DLLBIGJFEIG": 3146793980,
+  "JCJLFNODJNG": 3506261662,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "2",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "buffId": 12,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0,
+     16
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     0,
+     5,
+     0,
+     17
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Paimon_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 21,
+  "DLLBIGJFEIG": 344913700,
+  "IHHJNALBNKL": 698024500,
+  "NAFKEJACJGP": 2460201965,
+  "JCJLFNODJNG": 2618824254,
+  "JIIBELAIAPP": 2990849610,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "2",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     -5,
+     30,
+     20
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     5,
+     0,
+     -10,
+     21
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Paimon_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 22,
+  "NAFKEJACJGP": 500190053,
+  "JCJLFNODJNG": 1275808702,
+  "IHHJNALBNKL": 1891064524,
+  "JIIBELAIAPP": 2144099154,
+  "DLLBIGJFEIG": 3752240748,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "2",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     5,
+     0,
+     22
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     5,
+     0,
+     0,
+     23
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/NPCIcon/UI_NPC_Snezhnaya_Buturlina_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 23,
+  "DLLBIGJFEIG": 375918172,
+  "JIIBELAIAPP": 596517530,
+  "IHHJNALBNKL": 1955382084,
+  "NAFKEJACJGP": 3017536085,
+  "JCJLFNODJNG": 3889925006,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "4",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     5,
+     0,
+     -10,
+     24
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     -2,
+     5,
+     0,
+     25
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/NPCIcon/UI_NPC_Snezhnaya_Yurova_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 24,
+  "JCJLFNODJNG": 448709262,
+  "JIIBELAIAPP": 1161132762,
+  "NAFKEJACJGP": 3374387781,
+  "IHHJNALBNKL": 3949022044,
+  "DLLBIGJFEIG": 4093296428,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "3",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     5,
+     0,
+     -10,
+     3
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     -5,
+     0,
+     20,
+     4
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/NPCIcon/UI_NPC_Snezhnaya_Lopushina_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 25,
+  "IHHJNALBNKL": 56920692,
+  "DLLBIGJFEIG": 1119422300,
+  "JIIBELAIAPP": 2159540170,
+  "JCJLFNODJNG": 3030964014,
+  "NAFKEJACJGP": 4259661517,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "3",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_TYPE"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "buffId": 3,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0,
+     26
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     5,
+     -2,
+     0,
+     27
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Vodyanitsa_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 26,
+  "JIIBELAIAPP": 271061842,
+  "JCJLFNODJNG": 454259670,
+  "NAFKEJACJGP": 565221069,
+  "DLLBIGJFEIG": 1092532996,
+  "IHHJNALBNKL": 2130553708,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "4",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_DAY_COUNT_GT"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "buffId": 4,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     -5,
+     0,
+     20,
+     11
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 27,
+  "IHHJNALBNKL": 532491860,
+  "NAFKEJACJGP": 891015797,
+  "JIIBELAIAPP": 2191230554,
+  "DLLBIGJFEIG": 2381717324,
+  "JCJLFNODJNG": 3052073510,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     30,
+     12
+    ]
+   },
+   {
+    "buffId": 6,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0,
+     13
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 28,
+  "NAFKEJACJGP": 412702341,
+  "JCJLFNODJNG": 532472390,
+  "JIIBELAIAPP": 690136962,
+  "DLLBIGJFEIG": 1179172444,
+  "IHHJNALBNKL": 3052245532,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "",
+     ""
+    ],
+    "type": "QUEST_SCHEDULE_COND_NO_BIG_SUCCESS_EFFECT"
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "buffId": 7,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     -10,
+     15
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/ItemIcon/UI_AvatarIcon_Odette_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 29,
+  "NAFKEJACJGP": 1363301213,
+  "JCJLFNODJNG": 1568540662,
+  "DLLBIGJFEIG": 1635304052,
+  "JIIBELAIAPP": 2280770274,
+  "IHHJNALBNKL": 3085073004,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     0,
+     5,
+     0,
+     28
+    ]
+   },
+   {
+    "buffId": 10,
+    "MCKDGIMEPBD": [
+     0,
+     0,
+     0,
+     29
+    ]
+   },
+   {}
+  ]
+ },
+ {
+  "eventType": "ChoiceEvent",
+  "icon": "ART/UI/Atlas/NPCIcon/UI_NPC_Snezhnaya_Dorokhov_Circle",
+  "priority": 8,
+  "LOONFBHKLPL": 30,
+  "DLLBIGJFEIG": 1541529260,
+  "IHHJNALBNKL": 1664846468,
+  "NAFKEJACJGP": 2286064445,
+  "JCJLFNODJNG": 3168653902,
+  "JIIBELAIAPP": 3480852234,
+  "PFIIDPJOOHI": [
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   },
+   {
+    "param": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "ENPAIKGELJI": [
+   {
+    "MCKDGIMEPBD": [
+     -2,
+     5,
+     0,
+     30
+    ]
+   },
+   {
+    "MCKDGIMEPBD": [
+     5,
+     -2,
+     0,
+     31
+    ]
+   },
+   {}
+  ]
+ }
+]
